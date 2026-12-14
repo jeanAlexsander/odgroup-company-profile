@@ -1,0 +1,126 @@
+{
+  "390": {
+    "awards": {
+      "x": 0,
+      "y": 14460.61,
+      "w": 390,
+      "h": 449.52,
+      "padding": "0px 19.5px",
+      "font": "15px",
+      "lineHeight": "17.25px",
+      "display": "block",
+      "cols": "none",
+      "gap": "normal"
+    },
+    "awardsGrid": {
+      "x": 19.5,
+      "y": 14677.45,
+      "w": 351,
+      "h": 232.67,
+      "padding": "0px",
+      "font": "6.084px",
+      "lineHeight": "6.9966px",
+      "display": "grid",
+      "cols": "114.344px 114.344px 114.344px",
+      "gap": "3.9975px"
+    },
+    "values": {
+      "x": 0,
+      "y": 15003.72,
+      "w": 390,
+      "h": 361.95,
+      "padding": "0px 19.5px",
+      "font": "15px",
+      "lineHeight": "17.25px",
+      "display": "block",
+      "cols": "none",
+      "gap": "normal"
+    },
+    "valuesLists": {
+      "x": 19.5,
+      "y": 15161.28,
+      "w": 351,
+      "h": 204.39,
+      "padding": "0px",
+      "font": "15px",
+      "lineHeight": "17.25px",
+      "display": "grid",
+      "cols": "169.656px 169.656px",
+      "gap": "35.1px 11.7px"
+    },
+    "careers": {
+      "x": 0,
+      "y": 14343.84,
+      "w": 390,
+      "h": 19.27,
+      "padding": "0px",
+      "font": "16.77px",
+      "lineHeight": "19.2855px",
+      "display": "block",
+      "cols": "none",
+      "gap": "normal"
+    }
+  },
+  "1521": {
+    "awards": {
+      "x": 0,
+      "y": 11539.55,
+      "w": 1521,
+      "h": 602.72,
+      "padding": "0px 56.277px",
+      "font": "15px",
+      "lineHeight": "17.25px",
+      "display": "block",
+      "cols": "none",
+      "gap": "normal"
+    },
+    "awardsGrid": {
+      "x": 56.27,
+      "y": 11867,
+      "w": 1408.47,
+      "h": 275.27,
+      "padding": "0px",
+      "font": "23.7276px",
+      "lineHeight": "27.2867px",
+      "display": "grid",
+      "cols": "275.266px 275.266px 275.266px 275.266px 275.266px",
+      "gap": "8.04609px"
+    },
+    "values": {
+      "x": 0,
+      "y": 12355.2,
+      "w": 1521,
+      "h": 511.77,
+      "padding": "0px 56.277px",
+      "font": "15px",
+      "lineHeight": "17.25px",
+      "display": "block",
+      "cols": "none",
+      "gap": "normal"
+    },
+    "valuesLists": {
+      "x": 154.86,
+      "y": 12659.73,
+      "w": 1211.28,
+      "h": 207.23,
+      "padding": "0px",
+      "font": "15px",
+      "lineHeight": "17.25px",
+      "display": "grid",
+      "cols": "575.219px 575.234px",
+      "gap": "91.26px 60.84px"
+    },
+    "careers": {
+      "x": 0,
+      "y": 11281.67,
+      "w": 1521,
+      "h": 29.73,
+      "padding": "0px",
+      "font": "25.857px",
+      "lineHeight": "29.7355px",
+      "display": "block",
+      "cols": "none",
+      "gap": "normal"
+    }
+  }
+}

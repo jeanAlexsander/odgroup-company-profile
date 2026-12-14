@@ -1,0 +1,73 @@
+{
+  "scene": {
+    "tag": "div",
+    "cls": "sHY0mW_about-team-hero _3TtGnq_about-midpage-banner__hero",
+    "box": {
+      "x": 0,
+      "y": 7375.41,
+      "w": 1521,
+      "h": 1217.19
+    },
+    "height": "1217.19px",
+    "position": "relative",
+    "overflow": "visible",
+    "padding": "0px",
+    "margin": "0px"
+  },
+  "layers": [
+    {
+      "tag": "h2",
+      "cls": "sHY0mW_about-team-hero__heading",
+      "box": {
+        "x": 0,
+        "y": 7375.41,
+        "w": 1521,
+        "h": 1217.19
+      },
+      "inset": "auto",
+      "position": "static",
+      "maskSize": "auto",
+      "maskImage": "none",
+      "transform": "none",
+      "src": null
+    },
+    {
+      "tag": "div",
+      "cls": "sHY0mW_about-team-hero__image-wrapper",
+      "box": {
+        "x": 0,
+        "y": 7375.41,
+        "w": 1521,
+        "h": 1217.19
+      },
+      "inset": "auto",
+      "position": "static",
+      "maskSize": "auto",
+      "maskImage": "none",
+      "transform": "none",
+      "src": null
+    }
+  ],
+  "headings": [
+    {
+      "text": "We're onlyHumaan",
+      "box": {
+        "x": 0,
+        "y": 7375.41,
+        "w": 1521,
+        "h": 1217.19
+      },
+      "rel": {
+        "x": 0,
+        "y": 0
+      },
+      "font": "185.095px",
+      "lh": "185.095px",
+      "transform": "none",
+      "top": "auto",
+      "height": "1217.19px",
+      "width": "1521px",
+      "position": "static"
+    }
+  ]
+}

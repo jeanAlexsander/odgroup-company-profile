@@ -1,0 +1,116 @@
+{
+  "clientWidth": 390,
+  "mainH": 14150,
+  "out": [
+    {
+      "tag": "section",
+      "cls": "hero",
+      "top": 0,
+      "h": 601,
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px"
+    },
+    {
+      "tag": "div",
+      "cls": "intro",
+      "top": 601,
+      "h": 237,
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px"
+    },
+    {
+      "tag": "div",
+      "cls": "gallery",
+      "top": 938,
+      "h": 164,
+      "mt": "99.84px",
+      "mb": "99.84px",
+      "pt": "0px",
+      "pb": "0px"
+    },
+    {
+      "tag": "section",
+      "cls": "block",
+      "top": 1201,
+      "h": 805,
+      "mt": "0px",
+      "mb": "93.6px",
+      "pt": "0px",
+      "pb": "0px"
+    },
+    {
+      "tag": "section",
+      "cls": "block capabilities",
+      "top": 2100,
+      "h": 732,
+      "mt": "0px",
+      "mb": "93.6px",
+      "pt": "0px",
+      "pb": "0px"
+    },
+    {
+      "tag": "div",
+      "cls": "blue",
+      "top": 2925,
+      "h": 1133,
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "46.8px",
+      "pb": "105.3px"
+    },
+    {
+      "tag": "div",
+      "cls": "profiles",
+      "top": 4059,
+      "h": 9065,
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "93.6px",
+      "pb": "39px"
+    },
+    {
+      "tag": "div",
+      "cls": "careers",
+      "top": 13128,
+      "h": 19,
+      "mt": "3.9px",
+      "mb": "97.5px",
+      "pt": "0px",
+      "pb": "0px"
+    },
+    {
+      "tag": "section",
+      "cls": "block awards",
+      "top": 13245,
+      "h": 449,
+      "mt": "0px",
+      "mb": "93.6px",
+      "pt": "0px",
+      "pb": "0px"
+    },
+    {
+      "tag": "section",
+      "cls": "block",
+      "top": 13788,
+      "h": 362,
+      "mt": "0px",
+      "mb": "35.1px",
+      "pt": "0px",
+      "pb": "0px"
+    },
+    {
+      "tag": "footer",
+      "cls": "",
+      "top": 14185,
+      "h": 534,
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "58.5px",
+      "pb": "110px"
+    }
+  ]
+}

@@ -1,0 +1,1329 @@
+{
+  "width": 1440,
+  "height": 900,
+  "contentWidth": 1440,
+  "scrollWidth": 1440,
+  "scrollbar": 0,
+  "metrics": {
+    "hero": {
+      "h1": {
+        "x": 40,
+        "y": 205,
+        "w": 1200,
+        "h": 200,
+        "display": "block",
+        "font": "100.001px",
+        "lh": "100.001px",
+        "ls": "normal",
+        "pad": "0px",
+        "margin": "0px",
+        "gap": "normal",
+        "cols": "none",
+        "color": "rgb(15, 29, 7)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "transform": "none",
+        "opacity": "1",
+        "radius": "0px"
+      },
+      "words": [
+        "World-class",
+        "World-class",
+        "digital",
+        "digital",
+        "products,",
+        "products,",
+        "idea",
+        "idea",
+        "to",
+        "to",
+        "execution.",
+        "execution."
+      ],
+      "wordBoxes": [
+        {
+          "text": "World-class",
+          "x": 40,
+          "y": 205,
+          "w": 518.75,
+          "h": 100,
+          "display": "inline-block",
+          "font": "100.001px",
+          "lh": "100.001px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px 19.0501px 0px 0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "none",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "World-class",
+          "x": 40,
+          "y": 205,
+          "w": 518.36,
+          "h": 100,
+          "display": "block",
+          "font": "100.001px",
+          "lh": "100.001px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "matrix(0.899047, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "digital",
+          "x": 577.8,
+          "y": 205,
+          "w": 261.52,
+          "h": 100,
+          "display": "inline-block",
+          "font": "100.001px",
+          "lh": "100.001px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px 19.0501px 0px 0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "none",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "digital",
+          "x": 577.8,
+          "y": 205,
+          "w": 261.23,
+          "h": 100,
+          "display": "block",
+          "font": "100.001px",
+          "lh": "100.001px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "matrix(0.898679, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "products,",
+          "x": 40,
+          "y": 305,
+          "w": 413.55,
+          "h": 100,
+          "display": "inline-block",
+          "font": "100.001px",
+          "lh": "100.001px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px 19.0501px 0px 0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "none",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "products,",
+          "x": 40,
+          "y": 305,
+          "w": 413.52,
+          "h": 100,
+          "display": "block",
+          "font": "100.001px",
+          "lh": "100.001px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "matrix(0.906901, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "idea",
+          "x": 472.59,
+          "y": 305,
+          "w": 184.91,
+          "h": 100,
+          "display": "inline-block",
+          "font": "100.001px",
+          "lh": "100.001px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px 19.0501px 0px 0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "none",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "idea",
+          "x": 472.59,
+          "y": 305,
+          "w": 184.47,
+          "h": 100,
+          "display": "block",
+          "font": "100.001px",
+          "lh": "100.001px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "matrix(0.906403, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "to",
+          "x": 676.55,
+          "y": 305,
+          "w": 88.02,
+          "h": 100,
+          "display": "inline-block",
+          "font": "100.001px",
+          "lh": "100.001px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px 19.0501px 0px 0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "none",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "to",
+          "x": 676.55,
+          "y": 305,
+          "w": 88.46,
+          "h": 100,
+          "display": "block",
+          "font": "100.001px",
+          "lh": "100.001px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "matrix(0.946405, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "execution.",
+          "x": 783.61,
+          "y": 305,
+          "w": 452.25,
+          "h": 100,
+          "display": "inline-block",
+          "font": "100.001px",
+          "lh": "100.001px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "none",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "execution.",
+          "x": 783.61,
+          "y": 305,
+          "w": 452.11,
+          "h": 100,
+          "display": "block",
+          "font": "100.001px",
+          "lh": "100.001px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "matrix(0.90996, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "radius": "0px"
+        }
+      ],
+      "directSpans": [
+        "World-class",
+        "digital",
+        "products,",
+        "idea",
+        "to",
+        "execution."
+      ]
+    },
+    "nav": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 165,
+        "display": "flex",
+        "font": "15px",
+        "lh": "17.25px",
+        "ls": "normal",
+        "pad": "34.5px 40.0005px 0px",
+        "margin": "0px",
+        "gap": "normal",
+        "cols": "none",
+        "color": "rgba(15, 29, 7, 0.7)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "transform": "none",
+        "opacity": "1",
+        "radius": "0px"
+      },
+      "nav": {
+        "x": 496.02,
+        "y": 19.98,
+        "w": 447.95,
+        "h": 45,
+        "display": "flex",
+        "font": "15px",
+        "lh": "17.25px",
+        "ls": "-0.6px",
+        "pad": "7.0005px",
+        "margin": "0px",
+        "gap": "normal",
+        "cols": "none",
+        "color": "rgba(15, 29, 7, 0.7)",
+        "bg": "rgba(255, 255, 255, 0.71)",
+        "transform": "matrix(1, 0, 0, 1, -223.977, 0)",
+        "opacity": "1",
+        "radius": "99px"
+      },
+      "links": [
+        {
+          "label": "Home",
+          "href": "/#top",
+          "current": null,
+          "box": {
+            "x": 503.02,
+            "y": 26.98,
+            "w": 64.17,
+            "h": 31,
+            "display": "grid",
+            "font": "15px",
+            "lh": "17.25px",
+            "ls": "-0.6px",
+            "pad": "0px 12px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "40.1719px",
+            "color": "rgb(15, 29, 7)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          }
+        },
+        {
+          "label": "About",
+          "href": "#work-hero",
+          "current": null,
+          "box": {
+            "x": 567.2,
+            "y": 26.98,
+            "w": 64.59,
+            "h": 31,
+            "display": "grid",
+            "font": "15px",
+            "lh": "17.25px",
+            "ls": "-0.6px",
+            "pad": "0px 12px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "40.5938px",
+            "color": "rgb(15, 29, 7)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          }
+        },
+        {
+          "label": "Work",
+          "href": "/work",
+          "current": "page",
+          "box": {
+            "x": 631.79,
+            "y": 26.98,
+            "w": 59.77,
+            "h": 31,
+            "display": "grid",
+            "font": "15px",
+            "lh": "17.25px",
+            "ls": "-0.6px",
+            "pad": "0px 12px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "35.7656px",
+            "color": "rgb(144, 241, 136)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          }
+        },
+        {
+          "label": "Expertise",
+          "href": "#categories",
+          "current": null,
+          "box": {
+            "x": 691.55,
+            "y": 26.98,
+            "w": 86.58,
+            "h": 31,
+            "display": "grid",
+            "font": "15px",
+            "lh": "17.25px",
+            "ls": "-0.6px",
+            "pad": "0px 12px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "62.5781px",
+            "color": "rgb(15, 29, 7)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          }
+        },
+        {
+          "label": "Thinking",
+          "href": "#work-grid",
+          "current": null,
+          "box": {
+            "x": 778.13,
+            "y": 26.98,
+            "w": 81.98,
+            "h": 31,
+            "display": "grid",
+            "font": "15px",
+            "lh": "17.25px",
+            "ls": "-0.6px",
+            "pad": "0px 12px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "57.9844px",
+            "color": "rgb(15, 29, 7)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          }
+        },
+        {
+          "label": "Contact",
+          "href": "#contact",
+          "current": null,
+          "box": {
+            "x": 860.12,
+            "y": 26.98,
+            "w": 76.86,
+            "h": 31,
+            "display": "grid",
+            "font": "15px",
+            "lh": "17.25px",
+            "ls": "-0.6px",
+            "pad": "0px 12px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "52.8594px",
+            "color": "rgb(15, 29, 7)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          }
+        }
+      ]
+    },
+    "categories": {
+      "container": {
+        "x": 40,
+        "y": 485,
+        "w": 1232.69,
+        "h": 34.98000000000002
+      },
+      "links": [
+        {
+          "label": "Featured",
+          "href": "/work",
+          "current": "page",
+          "cls": "is-active",
+          "box": {
+            "x": 40,
+            "y": 485,
+            "w": 82.11,
+            "h": 34.98,
+            "font": "15px",
+            "pad": "0px 12px",
+            "radius": "1485px"
+          }
+        },
+        {
+          "label": "Professional Services",
+          "href": "/work?category=professional-services",
+          "current": null,
+          "cls": "",
+          "box": {
+            "x": 132.11,
+            "y": 485,
+            "w": 164.94,
+            "h": 34.98,
+            "font": "15px",
+            "pad": "0px 12px",
+            "radius": "1485px"
+          }
+        },
+        {
+          "label": "Not for Profit",
+          "href": "/work?category=not-for-profit",
+          "current": null,
+          "cls": "",
+          "box": {
+            "x": 307.05,
+            "y": 485,
+            "w": 107.03,
+            "h": 34.98,
+            "font": "15px",
+            "pad": "0px 12px",
+            "radius": "1485px"
+          }
+        },
+        {
+          "label": "Innovation",
+          "href": "/work?category=innovation",
+          "current": null,
+          "cls": "",
+          "box": {
+            "x": 424.08,
+            "y": 485,
+            "w": 92.17,
+            "h": 34.98,
+            "font": "15px",
+            "pad": "0px 12px",
+            "radius": "1485px"
+          }
+        },
+        {
+          "label": "Home & Property",
+          "href": "/work?category=property-home",
+          "current": null,
+          "cls": "",
+          "box": {
+            "x": 526.25,
+            "y": 485,
+            "w": 136.42,
+            "h": 34.98,
+            "font": "15px",
+            "pad": "0px 12px",
+            "radius": "1485px"
+          }
+        },
+        {
+          "label": "Education",
+          "href": "/work?category=education",
+          "current": null,
+          "cls": "",
+          "box": {
+            "x": 672.67,
+            "y": 485,
+            "w": 89.56,
+            "h": 34.98,
+            "font": "15px",
+            "pad": "0px 12px",
+            "radius": "1485px"
+          }
+        },
+        {
+          "label": "Health & Wellbeing",
+          "href": "/work?category=health-wellbeing",
+          "current": null,
+          "cls": "",
+          "box": {
+            "x": 772.23,
+            "y": 485,
+            "w": 147.28,
+            "h": 34.98,
+            "font": "15px",
+            "pad": "0px 12px",
+            "radius": "1485px"
+          }
+        },
+        {
+          "label": "Industry",
+          "href": "/work?category=industry",
+          "current": null,
+          "cls": "",
+          "box": {
+            "x": 929.52,
+            "y": 485,
+            "w": 77.86,
+            "h": 34.98,
+            "font": "15px",
+            "pad": "0px 12px",
+            "radius": "1485px"
+          }
+        },
+        {
+          "label": "Community & Purpose",
+          "href": "/work?category=community-purpose",
+          "current": null,
+          "cls": "",
+          "box": {
+            "x": 1017.38,
+            "y": 485,
+            "w": 171.42,
+            "h": 34.98,
+            "font": "15px",
+            "pad": "0px 12px",
+            "radius": "1485px"
+          }
+        },
+        {
+          "label": "UI & UX",
+          "href": "/work?category=ui-ux",
+          "current": null,
+          "cls": "",
+          "box": {
+            "x": 1198.8,
+            "y": 485,
+            "w": 73.89,
+            "h": 34.98,
+            "font": "15px",
+            "pad": "0px 12px",
+            "radius": "1485px"
+          }
+        }
+      ]
+    },
+    "grid": {
+      "container": {
+        "x": 40,
+        "y": 589.98,
+        "w": 1360,
+        "h": 9469.45,
+        "display": "grid",
+        "font": "15px",
+        "lh": "17.25px",
+        "ls": "normal",
+        "pad": "0px",
+        "margin": "70.0005px 0px",
+        "gap": "30px",
+        "cols": "665px 665px",
+        "color": "rgba(15, 29, 7, 0.7)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "transform": "none",
+        "opacity": "1",
+        "radius": "0px"
+      },
+      "cols": "665px 665px",
+      "gap": "30px",
+      "rowGap": "30px",
+      "cards": [
+        {
+          "slug": "exposing-surveillance",
+          "shape": "landscape",
+          "video": false,
+          "img": "/work/exposing-surveillance.webp",
+          "natural": {
+            "w": 1452,
+            "h": 890
+          },
+          "title": "Exposing Surveillance",
+          "titleBox": {
+            "x": 70,
+            "y": 1369.58,
+            "w": 1300,
+            "h": 30,
+            "display": "block",
+            "font": "19.9995px",
+            "lh": "30px",
+            "ls": "normal",
+            "pad": "0px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "none",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          },
+          "box": {
+            "x": 40,
+            "y": 589.98,
+            "w": 1360,
+            "h": 833.59
+          },
+          "ratio": 0.6129
+        },
+        {
+          "slug": "national-breast-cancer-foundation",
+          "shape": "portrait",
+          "video": false,
+          "img": "/work/national-breast-cancer-foundation.webp",
+          "natural": {
+            "w": 932,
+            "h": 1402
+          },
+          "title": "National Breast Cancer Foundation",
+          "titleBox": {
+            "x": 70,
+            "y": 2233.16,
+            "w": 605,
+            "h": 30,
+            "display": "block",
+            "font": "19.9995px",
+            "lh": "30px",
+            "ls": "normal",
+            "pad": "0px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "none",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          },
+          "box": {
+            "x": 40,
+            "y": 1453.58,
+            "w": 665,
+            "h": 833.58
+          },
+          "ratio": 1.2535
+        },
+        {
+          "slug": "talk-n-walk",
+          "shape": "portrait",
+          "video": false,
+          "img": "/work/talk-n-walk.webp",
+          "natural": {
+            "w": 932,
+            "h": 1402
+          },
+          "title": "Talk N Walk",
+          "titleBox": {
+            "x": 765,
+            "y": 2233.16,
+            "w": 605,
+            "h": 30,
+            "display": "block",
+            "font": "19.9995px",
+            "lh": "30px",
+            "ls": "normal",
+            "pad": "0px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "none",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          },
+          "box": {
+            "x": 735,
+            "y": 1453.58,
+            "w": 665,
+            "h": 833.58
+          },
+          "ratio": 1.2535
+        },
+        {
+          "slug": "trails-wa-mobile-app",
+          "shape": "landscape",
+          "video": false,
+          "img": "/work/trails-wa-mobile-app.webp",
+          "natural": {
+            "w": 1452,
+            "h": 890
+          },
+          "title": "Trails WA Mobile App",
+          "titleBox": {
+            "x": 70,
+            "y": 3096.75,
+            "w": 1300,
+            "h": 30,
+            "display": "block",
+            "font": "19.9995px",
+            "lh": "30px",
+            "ls": "normal",
+            "pad": "0px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "none",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          },
+          "box": {
+            "x": 40,
+            "y": 2317.16,
+            "w": 1360,
+            "h": 833.59
+          },
+          "ratio": 0.6129
+        },
+        {
+          "slug": "sussex-taps",
+          "shape": "portrait",
+          "video": false,
+          "img": "/work/sussex-taps.webp",
+          "natural": {
+            "w": 932,
+            "h": 1402
+          },
+          "title": "Sussex Taps",
+          "titleBox": {
+            "x": 70,
+            "y": 3960.33,
+            "w": 605,
+            "h": 30,
+            "display": "block",
+            "font": "19.9995px",
+            "lh": "30px",
+            "ls": "normal",
+            "pad": "0px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "none",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          },
+          "box": {
+            "x": 40,
+            "y": 3180.75,
+            "w": 665,
+            "h": 833.58
+          },
+          "ratio": 1.2535
+        },
+        {
+          "slug": "chaleit",
+          "shape": "portrait",
+          "video": false,
+          "img": "/work/chaleit.webp",
+          "natural": {
+            "w": 932,
+            "h": 1402
+          },
+          "title": "Chaleit",
+          "titleBox": {
+            "x": 765,
+            "y": 3960.33,
+            "w": 605,
+            "h": 30,
+            "display": "block",
+            "font": "19.9995px",
+            "lh": "30px",
+            "ls": "normal",
+            "pad": "0px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "none",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          },
+          "box": {
+            "x": 735,
+            "y": 3180.75,
+            "w": 665,
+            "h": 833.58
+          },
+          "ratio": 1.2535
+        },
+        {
+          "slug": "marvell-tile-stone",
+          "shape": "landscape",
+          "video": false,
+          "img": "/work/marvell-tile-stone.webp",
+          "natural": {
+            "w": 1452,
+            "h": 890
+          },
+          "title": "Marvell Tile & Stone",
+          "titleBox": {
+            "x": 70,
+            "y": 4823.92,
+            "w": 1300,
+            "h": 30,
+            "display": "block",
+            "font": "19.9995px",
+            "lh": "30px",
+            "ls": "normal",
+            "pad": "0px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "none",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          },
+          "box": {
+            "x": 40,
+            "y": 4044.33,
+            "w": 1360,
+            "h": 833.59
+          },
+          "ratio": 0.6129
+        },
+        {
+          "slug": "cancer-council-wa",
+          "shape": "portrait",
+          "video": false,
+          "img": "/work/cancer-council-wa.webp",
+          "natural": {
+            "w": 932,
+            "h": 1402
+          },
+          "title": "Cancer Council WA",
+          "titleBox": {
+            "x": 70,
+            "y": 5687.5,
+            "w": 605,
+            "h": 30,
+            "display": "block",
+            "font": "19.9995px",
+            "lh": "30px",
+            "ls": "normal",
+            "pad": "0px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "none",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          },
+          "box": {
+            "x": 40,
+            "y": 4907.92,
+            "w": 665,
+            "h": 833.58
+          },
+          "ratio": 1.2535
+        },
+        {
+          "slug": "loam",
+          "shape": "portrait",
+          "video": false,
+          "img": "/work/loam.webp",
+          "natural": {
+            "w": 932,
+            "h": 1402
+          },
+          "title": "Loam",
+          "titleBox": {
+            "x": 765,
+            "y": 5687.5,
+            "w": 605,
+            "h": 30,
+            "display": "block",
+            "font": "19.9995px",
+            "lh": "30px",
+            "ls": "normal",
+            "pad": "0px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "none",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          },
+          "box": {
+            "x": 735,
+            "y": 4907.92,
+            "w": 665,
+            "h": 833.58
+          },
+          "ratio": 1.2535
+        },
+        {
+          "slug": "scotch-college-melbourne",
+          "shape": "landscape",
+          "video": false,
+          "img": "/work/scotch-college-melbourne.webp",
+          "natural": {
+            "w": 1452,
+            "h": 890
+          },
+          "title": "Scotch College Melbourne",
+          "titleBox": {
+            "x": 70,
+            "y": 6551.09,
+            "w": 1300,
+            "h": 30,
+            "display": "block",
+            "font": "19.9995px",
+            "lh": "30px",
+            "ls": "normal",
+            "pad": "0px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "none",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          },
+          "box": {
+            "x": 40,
+            "y": 5771.5,
+            "w": 1360,
+            "h": 833.59
+          },
+          "ratio": 0.6129
+        },
+        {
+          "slug": "ahwaa",
+          "shape": "portrait",
+          "video": false,
+          "img": "/work/ahwaa.webp",
+          "natural": {
+            "w": 932,
+            "h": 1402
+          },
+          "title": "AHWAA",
+          "titleBox": {
+            "x": 70,
+            "y": 7414.67,
+            "w": 605,
+            "h": 30,
+            "display": "block",
+            "font": "19.9995px",
+            "lh": "30px",
+            "ls": "normal",
+            "pad": "0px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "none",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          },
+          "box": {
+            "x": 40,
+            "y": 6635.09,
+            "w": 665,
+            "h": 833.58
+          },
+          "ratio": 1.2535
+        },
+        {
+          "slug": "peoplekind",
+          "shape": "portrait",
+          "video": false,
+          "img": "/work/peoplekind.webp",
+          "natural": {
+            "w": 932,
+            "h": 1402
+          },
+          "title": "PeopleKind",
+          "titleBox": {
+            "x": 765,
+            "y": 7414.67,
+            "w": 605,
+            "h": 30,
+            "display": "block",
+            "font": "19.9995px",
+            "lh": "30px",
+            "ls": "normal",
+            "pad": "0px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "none",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          },
+          "box": {
+            "x": 735,
+            "y": 6635.09,
+            "w": 665,
+            "h": 833.58
+          },
+          "ratio": 1.2535
+        },
+        {
+          "slug": "pique",
+          "shape": "landscape",
+          "video": false,
+          "img": "/work/pique.webp",
+          "natural": {
+            "w": 1452,
+            "h": 890
+          },
+          "title": "PIQUE",
+          "titleBox": {
+            "x": 70,
+            "y": 8278.27,
+            "w": 1300,
+            "h": 30,
+            "display": "block",
+            "font": "19.9995px",
+            "lh": "30px",
+            "ls": "normal",
+            "pad": "0px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "none",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          },
+          "box": {
+            "x": 40,
+            "y": 7498.67,
+            "w": 1360,
+            "h": 833.59
+          },
+          "ratio": 0.6129
+        },
+        {
+          "slug": "fair-go-finance",
+          "shape": "portrait",
+          "video": false,
+          "img": "/work/fair-go-finance.webp",
+          "natural": {
+            "w": 932,
+            "h": 1402
+          },
+          "title": "Fair Go Finance",
+          "titleBox": {
+            "x": 70,
+            "y": 9141.84,
+            "w": 605,
+            "h": 30,
+            "display": "block",
+            "font": "19.9995px",
+            "lh": "30px",
+            "ls": "normal",
+            "pad": "0px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "none",
+            "color": "rgb(15, 29, 7)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          },
+          "box": {
+            "x": 40,
+            "y": 8362.27,
+            "w": 665,
+            "h": 833.58
+          },
+          "ratio": 1.2535
+        },
+        {
+          "slug": "ferox",
+          "shape": "portrait",
+          "video": false,
+          "img": "/work/ferox.webp",
+          "natural": {
+            "w": 932,
+            "h": 1402
+          },
+          "title": "Ferox",
+          "titleBox": {
+            "x": 765,
+            "y": 9141.84,
+            "w": 605,
+            "h": 30,
+            "display": "block",
+            "font": "19.9995px",
+            "lh": "30px",
+            "ls": "normal",
+            "pad": "0px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "none",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          },
+          "box": {
+            "x": 735,
+            "y": 8362.27,
+            "w": 665,
+            "h": 833.58
+          },
+          "ratio": 1.2535
+        },
+        {
+          "slug": "fluidity",
+          "shape": "landscape",
+          "video": false,
+          "img": "/work/fluidity.webp",
+          "natural": {
+            "w": 1452,
+            "h": 890
+          },
+          "title": "Fluidity",
+          "titleBox": {
+            "x": 70,
+            "y": 10005.44,
+            "w": 1300,
+            "h": 30,
+            "display": "block",
+            "font": "19.9995px",
+            "lh": "30px",
+            "ls": "normal",
+            "pad": "0px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "none",
+            "color": "rgb(255, 255, 255)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          },
+          "box": {
+            "x": 40,
+            "y": 9225.84,
+            "w": 1360,
+            "h": 833.59
+          },
+          "ratio": 0.6129
+        }
+      ]
+    },
+    "spacing": {
+      "heroToCategories": 80,
+      "categoriesToGrid": 70,
+      "gridToFooter": null
+    },
+    "footer": {
+      "root": null,
+      "cta": null,
+      "locations": null,
+      "footBar": null
+    },
+    "meta": {
+      "title": "Our Work — Humaan • Local motion study",
+      "bodyBg": "rgb(243, 243, 233)",
+      "bodyFont": "15px",
+      "pageHeight": 10129
+    }
+  },
+  "hover": {
+    "landscape": {
+      "before": {
+        "img": {
+          "transform": "none",
+          "opacity": "1",
+          "display": "block",
+          "visibility": "visible"
+        },
+        "video": null,
+        "title": "Exposing Surveillance"
+      },
+      "after": {
+        "img": {
+          "transform": "matrix(1.035, 0, 0, 1.035, 0, 0)",
+          "opacity": "1",
+          "display": "block",
+          "visibility": "visible"
+        },
+        "video": null,
+        "title": "Exposing Surveillance"
+      }
+    },
+    "portrait": {
+      "before": {
+        "img": {
+          "transform": "none",
+          "opacity": "1",
+          "display": "block",
+          "visibility": "visible"
+        },
+        "video": null,
+        "title": "National Breast Cancer Foundation"
+      },
+      "after": {
+        "img": {
+          "transform": "matrix(1.035, 0, 0, 1.035, 0, 0)",
+          "opacity": "1",
+          "display": "block",
+          "visibility": "visible"
+        },
+        "video": null,
+        "title": "National Breast Cancer Foundation"
+      }
+    }
+  },
+  "overflow": {
+    "scrollWidthReal": 1440,
+    "clientWidth": 1440,
+    "maxRight": 1440,
+    "innerWidth": 1440
+  },
+  "consoleErrors": [],
+  "shot": "measurements\\after-reveal\\shot-local-1440-0.png"
+}

@@ -1,0 +1,21 @@
+# Poster sources - public Humaan /work page, captured 2026-12-14.
+# Independent study; not affiliated with Humaan. Media used only for local comparison.
+# Originals remain the property of Humaan and its clients. Downloaded once for
+# layout comparison; not for redistribution or commercial use.
+
+exposing-surveillance	landscape	https://ik.imagekit.io/isclzlt7q/humaan-v6-production/images/swglobelandscape-884732_Xc3fzGW06.jpg?tr=w-1452,h-890,f-webp,q-80
+national-breast-cancer-foundation	portrait	https://ik.imagekit.io/isclzlt7q/humaan-v6-production/images/nbcf-card-portrait-outer-291862_L38VpiCrE.jpg?tr=w-932,h-1402,f-webp,q-80
+talk-n-walk	portrait	https://ik.imagekit.io/isclzlt7q/humaan-v6-production/images/talknwalk-portrait-card-287222_Jw5J77UpH.jpg?tr=w-932,h-1402,f-webp,q-80
+trails-wa-mobile-app	landscape	https://ik.imagekit.io/isclzlt7q/humaan-v6-production/images/Card_-_Landscape.jpeg?tr=w-1452,h-890,f-webp,q-80
+sussex-taps	portrait	https://ik.imagekit.io/isclzlt7q/humaan-v6-production/images/sussex-portrait-card-287244_GCNICoZF0.jpg?tr=w-932,h-1402,f-webp,q-80
+chaleit	portrait	https://ik.imagekit.io/isclzlt7q/humaan-v6-production/images/card-portrait-1078312_vFm4hIpVe.jpg?tr=w-932,h-1402,f-webp,q-80
+marvell-tile-stone	landscape	https://ik.imagekit.io/isclzlt7q/humaan-v6-production/images/card-ls-marvell-outer-150882439025358_7GJoyvwht.jpg?tr=w-1452,h-890,f-webp,q-80
+cancer-council-wa	portrait	https://ik.imagekit.io/isclzlt7q/humaan-v6-production/images/ccwa-portrait-card-287266_YJLf16BtM.jpg?tr=w-932,h-1402,f-webp,q-80
+loam	portrait	https://ik.imagekit.io/isclzlt7q/humaan-v6-production/images/loam-portrait-outer-301514_3cjGqsVTP.jpg?tr=w-932,h-1402,f-webp,q-80
+scotch-college-melbourne	landscape	https://ik.imagekit.io/isclzlt7q/humaan-v6-production/images/scotchbg-1415376_QvLjmTE1L.webp?tr=w-1452,h-890,f-webp,q-80
+ahwaa	portrait	https://ik.imagekit.io/isclzlt7q/humaan-v6-production/images/card-portrait-119730453775996_3KpOvn0K3.jpg?tr=w-932,h-1402,f-webp,q-80
+peoplekind	portrait	https://ik.imagekit.io/isclzlt7q/humaan-v6-production/images/Card_-_Portrait-3.jpg?tr=w-932,h-1402,f-webp,q-80
+pique	landscape	https://ik.imagekit.io/isclzlt7q/humaan-v6-production/images/card-pique-landscape-286221_LVlHsP7Uf.jpg?tr=w-1452,h-890,f-webp,q-80
+fair-go-finance	portrait	https://ik.imagekit.io/isclzlt7q/humaan-v6-production/images/background-2-692501_RjtQ4Wp59.png?tr=w-932,h-1402,f-webp,q-80
+ferox	portrait	https://ik.imagekit.io/isclzlt7q/humaan-v6-production/images/ferox-outer-267439_sMd4XOTi0.jpg?tr=w-932,h-1402,f-webp,q-80
+fluidity	landscape	https://ik.imagekit.io/isclzlt7q/humaan-v6-production/images/card-landscape-1076635_a4cVfiXpy.jpg?tr=w-1452,h-890,f-webp,q-80

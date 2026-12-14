@@ -1,0 +1,17 @@
+npm notice run about-lab@1.0.0 test:ui
+npm notice run playwright test
+[WebServer] npm notice run about-lab@1.0.0 start
+[WebServer] npm notice run next start --hostname 127.0.0.1 --port 3107
+
+Running 8 tests using 1 worker
+
+  ✓  1 tests\about.spec.ts:8:3 › Layout and navigation at 1521 (3.3s)
+  ✓  2 tests\about.spec.ts:8:3 › Layout and navigation at 1440 (3.6s)
+  ✓  3 tests\about.spec.ts:8:3 › Layout and navigation at 390 (2.0s)
+  ✓  4 tests\about.spec.ts:8:3 › Layout and navigation at 360 (2.0s)
+  ✓  5 tests\about.spec.ts:223:1 › hero matches README coordinates at 1536x720 (1.6s)
+  ✓  6 tests\about.spec.ts:252:1 › gallery pause and play keeps one clock (626ms)
+  ✓  7 tests\about.spec.ts:265:1 › testimonial layout stays stable (2.3s)
+  ✓  8 tests\about.spec.ts:291:1 › Reduced motion and controls (1.7s)
+
+  8 passed (20.3s)

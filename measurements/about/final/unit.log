@@ -1,0 +1,13 @@
+npm notice run about-lab@1.0.0 test
+npm notice run node --experimental-strip-types --test tests/geometry.test.mjs
+✔ desktop y440: headline, photo and first paragraph (3.2765ms)
+✔ carousel cycles from either end (0.5169ms)
+✔ all 37 media files have content (2.7631ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 392.1765

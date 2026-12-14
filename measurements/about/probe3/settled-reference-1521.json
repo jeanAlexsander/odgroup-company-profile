@@ -1,0 +1,206 @@
+{
+  "target": "reference",
+  "base": "https://www.humaan.com/about",
+  "width": 1521,
+  "height": 900,
+  "results": {
+    "quotes": {
+      "section": {
+        "box": {
+          "x": 202.2,
+          "y": 6836.27,
+          "vy": 180.27,
+          "w": 1116.59,
+          "h": 539.14
+        },
+        "padding": "0px 40.2381px",
+        "width": "1116.59px",
+        "margin": "100.595px 0px 0px",
+        "gap": "normal",
+        "display": "block"
+      },
+      "blockquote": {
+        "box": {
+          "x": 242.44,
+          "y": 6872.47,
+          "vy": 216.47,
+          "w": 1036.13,
+          "h": 362.11
+        },
+        "font": "60.3571px",
+        "lh": "72.4285px",
+        "min": "auto",
+        "margin": "0px"
+      },
+      "tools": {
+        "box": {
+          "x": 1169.94,
+          "y": 7319.09,
+          "vy": 663.09,
+          "w": 108.63,
+          "h": 56.31
+        },
+        "display": "block",
+        "margin": "0px",
+        "gap": "normal",
+        "buttons": [
+          {
+            "box": {
+              "x": 1169.94,
+              "y": 7319.09,
+              "vy": 663.09,
+              "w": 54.31,
+              "h": 56.31
+            },
+            "bg": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "box": {
+              "x": 1224.25,
+              "y": 7319.09,
+              "vy": 663.09,
+              "w": 54.31,
+              "h": 56.31
+            },
+            "bg": "rgba(0, 0, 0, 0)"
+          }
+        ]
+      }
+    },
+    "team": {
+      "section": {
+        "box": {
+          "x": 0,
+          "y": 9296.77,
+          "vy": 1921.77,
+          "w": 1521,
+          "h": 2337.2
+        },
+        "padding": "0px 40.2381px",
+        "display": "block",
+        "cols": "none",
+        "gap": "normal"
+      },
+      "cards": [
+        {
+          "box": {
+            "x": 40.23,
+            "y": 9447.36,
+            "vy": 2072.36,
+            "w": 345.05,
+            "h": 423.73
+          },
+          "transform": "matrix(1, 0, 0, 1, 0, 50)",
+          "image": {
+            "x": 40.23,
+            "y": 9447.36,
+            "vy": 2072.36,
+            "w": 345.05,
+            "h": 423.73
+          },
+          "caption": {
+            "x": 91.97,
+            "y": 9819.58,
+            "vy": 2444.58,
+            "w": 241.58,
+            "h": 41.47
+          },
+          "radius": "0px",
+          "wRatio": 0.227
+        },
+        {
+          "box": {
+            "x": 40.23,
+            "y": 9447.36,
+            "vy": 2072.36,
+            "w": 345.05,
+            "h": 423.73
+          },
+          "transform": "none",
+          "image": {
+            "x": 40.23,
+            "y": 9447.36,
+            "vy": 2072.36,
+            "w": 345.05,
+            "h": 423.73
+          },
+          "caption": null,
+          "radius": "30px",
+          "wRatio": 0.227
+        },
+        {
+          "box": {
+            "x": 91.97,
+            "y": 9819.58,
+            "vy": 2444.58,
+            "w": 241.58,
+            "h": 41.47
+          },
+          "transform": "none",
+          "image": null,
+          "caption": null,
+          "radius": "1521px",
+          "wRatio": 0.159
+        },
+        {
+          "box": {
+            "x": 95.98,
+            "y": 9823.6,
+            "vy": 2448.6,
+            "w": 86.64,
+            "h": 33.44
+          },
+          "transform": "none",
+          "image": null,
+          "caption": null,
+          "radius": "1521px",
+          "wRatio": 0.057
+        },
+        {
+          "box": {
+            "x": 182.63,
+            "y": 9827.63,
+            "vy": 2452.63,
+            "w": 146.91,
+            "h": 25.38
+          },
+          "transform": "none",
+          "image": null,
+          "caption": null,
+          "radius": "0px",
+          "wRatio": 0.097
+        }
+      ]
+    },
+    "footer": {
+      "section": {
+        "box": {
+          "x": 0,
+          "y": 13491.81,
+          "vy": 129.81,
+          "w": 1521,
+          "h": 770.13
+        },
+        "padding": "0px",
+        "height": "770.125px",
+        "minHeight": "auto"
+      },
+      "cta": {
+        "x": -1,
+        "y": 13490.81,
+        "vy": 128.81,
+        "w": 1,
+        "h": 1
+      },
+      "floor": null,
+      "locations": null,
+      "bar": {
+        "x": 80.47,
+        "y": 14107.75,
+        "vy": 745.75,
+        "w": 1360.06,
+        "h": 91.83
+      }
+    }
+  }
+}

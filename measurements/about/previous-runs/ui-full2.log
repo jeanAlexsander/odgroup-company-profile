@@ -1,0 +1,73 @@
+npm notice run about-lab@1.0.0 test:ui
+npm notice run playwright test
+[WebServer] npm notice run about-lab@1.0.0 start
+[WebServer] npm notice run next start --hostname 127.0.0.1 --port 3107
+
+Running 8 tests using 1 worker
+
+  ✓  1 tests\about.spec.ts:8:3 › Layout and navigation at 1521 (3.4s)
+  ✓  2 tests\about.spec.ts:8:3 › Layout and navigation at 1440 (3.6s)
+  ✘  3 tests\about.spec.ts:8:3 › Layout and navigation at 390 (1.8s)
+  ✘  4 tests\about.spec.ts:8:3 › Layout and navigation at 360 (1.9s)
+  ✓  5 tests\about.spec.ts:223:1 › hero matches README coordinates at 1536x720 (1.8s)
+  ✓  6 tests\about.spec.ts:252:1 › gallery pause and play keeps one clock (652ms)
+  ✓  7 tests\about.spec.ts:265:1 › testimonial layout stays stable (1.8s)
+  ✓  8 tests\about.spec.ts:291:1 › Reduced motion and controls (1.3s)
+
+
+  1) tests\about.spec.ts:8:3 › Layout and navigation at 390 ────────────────────────────────────────
+
+    Error: expect(received).toBeCloseTo(expected, precision)
+
+    Expected: 0.23
+    Received: 0.10997596153846154
+
+    Expected precision:    2
+    Expected difference: < 0.005
+    Received difference:   0.12002403846153847
+
+      212 |       }),
+      213 |     );
+    > 214 |     expect(heading[0].top / sceneHeight).toBeCloseTo(0.23, 2);
+          |                                          ^
+      215 |     expect(heading[1].top / sceneHeight).toBeCloseTo(0.34, 2);
+      216 |     expect(heading[0].ratio).toBeCloseTo(1, 2);
+      217 |     await nav.getByText("Expertise").click();
+        at C:\1CodePerimental\Humaan-About-Codex\about-lab\tests\about.spec.ts:214:42
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\about-Layout-and-navigation-at-390\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\about-Layout-and-navigation-at-390\error-context.md
+
+  2) tests\about.spec.ts:8:3 › Layout and navigation at 360 ────────────────────────────────────────
+
+    Error: expect(received).toBeCloseTo(expected, precision)
+
+    Expected: 0.23
+    Received: 0.109971875
+
+    Expected precision:    2
+    Expected difference: < 0.005
+    Received difference:   0.12002812500000001
+
+      212 |       }),
+      213 |     );
+    > 214 |     expect(heading[0].top / sceneHeight).toBeCloseTo(0.23, 2);
+          |                                          ^
+      215 |     expect(heading[1].top / sceneHeight).toBeCloseTo(0.34, 2);
+      216 |     expect(heading[0].ratio).toBeCloseTo(1, 2);
+      217 |     await nav.getByText("Expertise").click();
+        at C:\1CodePerimental\Humaan-About-Codex\about-lab\tests\about.spec.ts:214:42
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\about-Layout-and-navigation-at-360\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\about-Layout-and-navigation-at-360\error-context.md
+
+  2 failed
+    tests\about.spec.ts:8:3 › Layout and navigation at 390 ─────────────────────────────────────────
+    tests\about.spec.ts:8:3 › Layout and navigation at 360 ─────────────────────────────────────────
+  6 passed (19.8s)

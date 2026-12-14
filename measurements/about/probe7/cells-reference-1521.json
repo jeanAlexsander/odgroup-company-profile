@@ -1,0 +1,219 @@
+{
+  "grid": {
+    "cls": "kche6q_logo-grid",
+    "box": {
+      "x": 56.33,
+      "y": 4185.2,
+      "w": 1408.36,
+      "h": 1125.08
+    },
+    "display": "grid",
+    "cols": "275.234px 275.234px 275.234px 275.234px 275.234px",
+    "gap": "8.04763px",
+    "font": "15px",
+    "padding": "0px",
+    "margin": "0px"
+  },
+  "cells": [
+    {
+      "tag": "li",
+      "cls": "kche6q_logo-grid__item",
+      "text": "Techcrunch",
+      "box": {
+        "x": 6.33,
+        "y": 4185.2,
+        "w": 275.23,
+        "h": 275.23
+      },
+      "font": "15px",
+      "weight": "500",
+      "family": "neueMontreal, \"neueMontreal Fallback\"",
+      "letterSpacing": "normal",
+      "lineHeight": "17.25px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "aspect": "1 / 1",
+      "transform": "matrix(1, 0, 0, 1, -50, 0)"
+    },
+    {
+      "tag": "li",
+      "cls": "kche6q_logo-grid__item",
+      "text": "Satterley",
+      "box": {
+        "x": 289.61,
+        "y": 4185.2,
+        "w": 275.23,
+        "h": 275.23
+      },
+      "font": "15px",
+      "weight": "500",
+      "family": "neueMontreal, \"neueMontreal Fallback\"",
+      "letterSpacing": "normal",
+      "lineHeight": "17.25px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "aspect": "1 / 1",
+      "transform": "matrix(1, 0, 0, 1, -50, 0)"
+    },
+    {
+      "tag": "li",
+      "cls": "kche6q_logo-grid__item",
+      "text": "PayTo",
+      "box": {
+        "x": 572.89,
+        "y": 4185.2,
+        "w": 275.23,
+        "h": 275.23
+      },
+      "font": "15px",
+      "weight": "500",
+      "family": "neueMontreal, \"neueMontreal Fallback\"",
+      "letterSpacing": "normal",
+      "lineHeight": "17.25px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "aspect": "1 / 1",
+      "transform": "matrix(1, 0, 0, 1, -50, 0)"
+    },
+    {
+      "tag": "li",
+      "cls": "kche6q_logo-grid__item",
+      "text": "TrailsWA",
+      "box": {
+        "x": 856.17,
+        "y": 4185.2,
+        "w": 275.23,
+        "h": 275.23
+      },
+      "font": "15px",
+      "weight": "500",
+      "family": "neueMontreal, \"neueMontreal Fallback\"",
+      "letterSpacing": "normal",
+      "lineHeight": "17.25px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "aspect": "1 / 1",
+      "transform": "matrix(1, 0, 0, 1, -50, 0)"
+    },
+    {
+      "tag": "li",
+      "cls": "kche6q_logo-grid__item",
+      "text": "Cancer Council WA",
+      "box": {
+        "x": 1139.45,
+        "y": 4185.2,
+        "w": 275.23,
+        "h": 275.23
+      },
+      "font": "15px",
+      "weight": "500",
+      "family": "neueMontreal, \"neueMontreal Fallback\"",
+      "letterSpacing": "normal",
+      "lineHeight": "17.25px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "aspect": "1 / 1",
+      "transform": "matrix(1, 0, 0, 1, -50, 0)"
+    },
+    {
+      "tag": "li",
+      "cls": "kche6q_logo-grid__item",
+      "text": "Sussex",
+      "box": {
+        "x": 6.33,
+        "y": 4468.48,
+        "w": 275.23,
+        "h": 275.23
+      },
+      "font": "15px",
+      "weight": "500",
+      "family": "neueMontreal, \"neueMontreal Fallback\"",
+      "letterSpacing": "normal",
+      "lineHeight": "17.25px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "aspect": "1 / 1",
+      "transform": "matrix(1, 0, 0, 1, -50, 0)"
+    },
+    {
+      "tag": "li",
+      "cls": "kche6q_logo-grid__item",
+      "text": "Hospital Research Foundation G",
+      "box": {
+        "x": 289.61,
+        "y": 4468.48,
+        "w": 275.23,
+        "h": 275.23
+      },
+      "font": "15px",
+      "weight": "500",
+      "family": "neueMontreal, \"neueMontreal Fallback\"",
+      "letterSpacing": "normal",
+      "lineHeight": "17.25px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "aspect": "1 / 1",
+      "transform": "matrix(1, 0, 0, 1, -50, 0)"
+    },
+    {
+      "tag": "li",
+      "cls": "kche6q_logo-grid__item",
+      "text": "Agrifutures",
+      "box": {
+        "x": 572.89,
+        "y": 4468.48,
+        "w": 275.23,
+        "h": 275.23
+      },
+      "font": "15px",
+      "weight": "500",
+      "family": "neueMontreal, \"neueMontreal Fallback\"",
+      "letterSpacing": "normal",
+      "lineHeight": "17.25px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "aspect": "1 / 1",
+      "transform": "matrix(1, 0, 0, 1, -50, 0)"
+    },
+    {
+      "tag": "li",
+      "cls": "kche6q_logo-grid__item",
+      "text": "Argyle Diamonds",
+      "box": {
+        "x": 856.17,
+        "y": 4468.48,
+        "w": 275.23,
+        "h": 275.23
+      },
+      "font": "15px",
+      "weight": "500",
+      "family": "neueMontreal, \"neueMontreal Fallback\"",
+      "letterSpacing": "normal",
+      "lineHeight": "17.25px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "aspect": "1 / 1",
+      "transform": "matrix(1, 0, 0, 1, -50, 0)"
+    },
+    {
+      "tag": "li",
+      "cls": "kche6q_logo-grid__item",
+      "text": "Curtin University",
+      "box": {
+        "x": 1139.45,
+        "y": 4468.48,
+        "w": 275.23,
+        "h": 275.23
+      },
+      "font": "15px",
+      "weight": "500",
+      "family": "neueMontreal, \"neueMontreal Fallback\"",
+      "letterSpacing": "normal",
+      "lineHeight": "17.25px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "radius": "0px",
+      "aspect": "1 / 1",
+      "transform": "matrix(1, 0, 0, 1, -50, 0)"
+    }
+  ]
+}

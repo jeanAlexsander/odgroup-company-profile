@@ -1,0 +1,141 @@
+{
+  "scene": {
+    "tag": "div",
+    "cls": "blueScene",
+    "box": {
+      "x": 0,
+      "y": 7090.81,
+      "w": 1521,
+      "h": 1216.8
+    },
+    "height": "1216.8px",
+    "position": "relative",
+    "overflow": "hidden",
+    "padding": "0px",
+    "margin": "0px"
+  },
+  "layers": [
+    {
+      "tag": "img",
+      "cls": "",
+      "box": {
+        "x": 0,
+        "y": 7090.81,
+        "w": 1521,
+        "h": 1217.19
+      },
+      "inset": "0px",
+      "position": "absolute",
+      "maskSize": "100% auto",
+      "maskImage": "linear-gradient(rgba(0, 0, 0, 0), rgb(0, 0, 0) 25%, rgb(0, 0, 0) 75%, rgba(0, 0,",
+      "transform": "none",
+      "src": "/study/team.webp"
+    },
+    {
+      "tag": "h2",
+      "cls": "",
+      "box": {
+        "x": 0,
+        "y": 7226.32,
+        "w": 1521,
+        "h": 185.09
+      },
+      "inset": "121.672px 0px 0px",
+      "position": "absolute",
+      "maskSize": "100% auto",
+      "maskImage": "none",
+      "transform": "matrix(1, 0, 0, 1, 0, 13.8335)",
+      "src": null
+    },
+    {
+      "tag": "img",
+      "cls": "",
+      "box": {
+        "x": 0,
+        "y": 7090.81,
+        "w": 1521,
+        "h": 1217.19
+      },
+      "inset": "0px",
+      "position": "absolute",
+      "maskSize": "100% auto",
+      "maskImage": "url(\"http://127.0.0.1:3107/study/back.png\")",
+      "transform": "none",
+      "src": "/study/team.webp"
+    },
+    {
+      "tag": "h2",
+      "cls": "",
+      "box": {
+        "x": 0,
+        "y": 7384.51,
+        "w": 1521,
+        "h": 185.09
+      },
+      "inset": "279.859px 0px 0px",
+      "position": "absolute",
+      "maskSize": "100% auto",
+      "maskImage": "none",
+      "transform": "matrix(1, 0, 0, 1, 0, 13.8335)",
+      "src": null
+    },
+    {
+      "tag": "img",
+      "cls": "",
+      "box": {
+        "x": 0,
+        "y": 7090.81,
+        "w": 1521,
+        "h": 1217.19
+      },
+      "inset": "0px",
+      "position": "absolute",
+      "maskSize": "100% auto",
+      "maskImage": "url(\"http://127.0.0.1:3107/study/front.png\")",
+      "transform": "none",
+      "src": "/study/team.webp"
+    }
+  ],
+  "headings": [
+    {
+      "text": "We're only",
+      "box": {
+        "x": 0,
+        "y": 7226.32,
+        "w": 1521,
+        "h": 185.09
+      },
+      "rel": {
+        "x": 0,
+        "y": 135.51
+      },
+      "font": "185.106px",
+      "lh": "153.638px",
+      "transform": "matrix(1, 0, 0, 1, 0, 13.8335)",
+      "top": "121.672px",
+      "height": "185.094px",
+      "width": "1521px",
+      "position": "absolute"
+    },
+    {
+      "text": "Humaan",
+      "box": {
+        "x": 0,
+        "y": 7384.51,
+        "w": 1521,
+        "h": 185.09
+      },
+      "rel": {
+        "x": 0,
+        "y": 293.7
+      },
+      "font": "185.106px",
+      "lh": "153.638px",
+      "transform": "matrix(1, 0, 0, 1, 0, 13.8335)",
+      "top": "279.859px",
+      "height": "185.094px",
+      "width": "1521px",
+      "position": "absolute"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "auditedAt": "2026-12-14T13:03:03.865Z",
+  "base": "http://127.0.0.1:3107/work",
+  "viewports": [
+    {
+      "width": 1521,
+      "overflow": {
+        "scrollWidth": 1521,
+        "innerWidth": 1521
+      },
+      "scroll": {
+        "gridTop": 502,
+        "footerReached": true,
+        "backTop": true
+      },
+      "hoverChanged": true,
+      "filteredInnovation": 4,
+      "focus": {
+        "tag": "A",
+        "text": "humaan",
+        "outline": "3px",
+        "inViewport": true
+      },
+      "consoleErrors": [],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "overflow": {
+        "scrollWidth": 1440,
+        "innerWidth": 1440
+      },
+      "scroll": {
+        "gridTop": 500,
+        "footerReached": true,
+        "backTop": true
+      },
+      "hoverChanged": true,
+      "filteredInnovation": 4,
+      "focus": {
+        "tag": "A",
+        "text": "humaan",
+        "outline": "3px",
+        "inViewport": true
+      },
+      "consoleErrors": [],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "overflow": {
+        "scrollWidth": 390,
+        "innerWidth": 390
+      },
+      "scroll": {
+        "gridTop": 490,
+        "footerReached": true,
+        "backTop": true
+      },
+      "hoverChanged": true,
+      "filteredInnovation": 4,
+      "focus": {
+        "tag": "A",
+        "text": "humaan",
+        "outline": "3px",
+        "inViewport": true
+      },
+      "consoleErrors": [],
+      "pass": true
+    },
+    {
+      "width": 360,
+      "overflow": {
+        "scrollWidth": 360,
+        "innerWidth": 360
+      },
+      "scroll": {
+        "gridTop": 490,
+        "footerReached": true,
+        "backTop": true
+      },
+      "hoverChanged": true,
+      "filteredInnovation": 4,
+      "focus": {
+        "tag": "A",
+        "text": "humaan",
+        "outline": "3px",
+        "inViewport": true
+      },
+      "consoleErrors": [],
+      "pass": true
+    }
+  ],
+  "reducedMotion": {
+    "card": {
+      "opacity": "1",
+      "transform": "none"
+    },
+    "hero": {
+      "opacity": "1",
+      "transform": "none",
+      "animation": "none"
+    },
+    "drag": "false",
+    "consoleErrors": [],
+    "pass": true
+  },
+  "pass": true
+}

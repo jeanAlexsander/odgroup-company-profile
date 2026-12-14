@@ -1,0 +1,116 @@
+{
+  "clientWidth": 1521,
+  "mainH": 12912,
+  "out": [
+    {
+      "tag": "section",
+      "cls": "hero",
+      "top": 0,
+      "h": 2395,
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px"
+    },
+    {
+      "tag": "div",
+      "cls": "intro",
+      "top": 2090,
+      "h": 1049,
+      "mt": "-305.721px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px"
+    },
+    {
+      "tag": "div",
+      "cls": "gallery",
+      "top": 3207,
+      "h": 494,
+      "mt": "68.445px",
+      "mb": "243.36px",
+      "pt": "0px",
+      "pb": "0px"
+    },
+    {
+      "tag": "section",
+      "cls": "block",
+      "top": 3945,
+      "h": 1179,
+      "mt": "0px",
+      "mb": "288.99px",
+      "pt": "0px",
+      "pb": "0px"
+    },
+    {
+      "tag": "section",
+      "cls": "block capabilities",
+      "top": 5413,
+      "h": 946,
+      "mt": "0px",
+      "mb": "152.1px",
+      "pt": "0px",
+      "pb": "0px"
+    },
+    {
+      "tag": "div",
+      "cls": "blue",
+      "top": 6511,
+      "h": 2214,
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "91.26px",
+      "pb": "197.73px"
+    },
+    {
+      "tag": "div",
+      "cls": "profiles",
+      "top": 8725,
+      "h": 2583,
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "212.94px",
+      "pb": "152.1px"
+    },
+    {
+      "tag": "div",
+      "cls": "careers",
+      "top": 11323,
+      "h": 30,
+      "mt": "15.21px",
+      "mb": "228.15px",
+      "pt": "0px",
+      "pb": "0px"
+    },
+    {
+      "tag": "section",
+      "cls": "block awards",
+      "top": 11581,
+      "h": 606,
+      "mt": "0px",
+      "mb": "212.94px",
+      "pt": "0px",
+      "pb": "0px"
+    },
+    {
+      "tag": "section",
+      "cls": "block",
+      "top": 12400,
+      "h": 512,
+      "mt": "0px",
+      "mb": "136.89px",
+      "pt": "0px",
+      "pb": "0px"
+    },
+    {
+      "tag": "footer",
+      "cls": "",
+      "top": 13048,
+      "h": 688,
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "121.68px",
+      "pb": "45.63px"
+    }
+  ]
+}

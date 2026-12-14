@@ -1,0 +1,437 @@
+{
+  "360": {
+    "before": {
+      "scrollY": 0,
+      "clientWidth": 360,
+      "scrollWidth": 360,
+      "bodyScrollWidth": 360
+    },
+    "mid": 1790,
+    "back": 0,
+    "nav": {
+      "links": [
+        {
+          "text": "Home",
+          "x": 20.4,
+          "right": 72.7,
+          "visible": true
+        },
+        {
+          "text": "About",
+          "x": 72.7,
+          "right": 125.1,
+          "visible": true
+        },
+        {
+          "text": "Work",
+          "x": 125.1,
+          "right": 177.4,
+          "visible": true
+        },
+        {
+          "text": "Expertise",
+          "x": 177.4,
+          "right": 234.1,
+          "visible": true
+        },
+        {
+          "text": "Thinking",
+          "x": 234.1,
+          "right": 287.3,
+          "visible": true
+        },
+        {
+          "text": "Contact",
+          "x": 287.3,
+          "right": 339.6,
+          "visible": true
+        }
+      ],
+      "brandRight": 134,
+      "headerBottom": 84,
+      "minX": 20.4,
+      "maxRight": 339.6
+    },
+    "focus": [
+      {
+        "tag": "a",
+        "label": "Humaan home",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "Home",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "About",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "Work",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "Expertise",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "Thinking",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "Contact",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "button",
+        "label": "Change expression",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      }
+    ],
+    "film": "slide",
+    "errors": []
+  },
+  "390": {
+    "before": {
+      "scrollY": 0,
+      "clientWidth": 390,
+      "scrollWidth": 390,
+      "bodyScrollWidth": 390
+    },
+    "mid": 1790,
+    "back": 0,
+    "nav": {
+      "links": [
+        {
+          "text": "Home",
+          "x": 21.6,
+          "right": 74.3,
+          "visible": true
+        },
+        {
+          "text": "About",
+          "x": 74.3,
+          "right": 127.1,
+          "visible": true
+        },
+        {
+          "text": "Work",
+          "x": 127.1,
+          "right": 179.8,
+          "visible": true
+        },
+        {
+          "text": "Expertise",
+          "x": 179.8,
+          "right": 246.8,
+          "visible": true
+        },
+        {
+          "text": "Thinking",
+          "x": 246.8,
+          "right": 309.8,
+          "visible": true
+        },
+        {
+          "text": "Contact",
+          "x": 309.8,
+          "right": 368.4,
+          "visible": true
+        }
+      ],
+      "brandRight": 135.5,
+      "headerBottom": 84,
+      "minX": 21.6,
+      "maxRight": 368.4
+    },
+    "focus": [
+      {
+        "tag": "a",
+        "label": "Humaan home",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "Home",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "About",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "Work",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "Expertise",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "Thinking",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "Contact",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "button",
+        "label": "Change expression",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      }
+    ],
+    "film": "slide",
+    "errors": []
+  },
+  "1440": {
+    "before": {
+      "scrollY": 0,
+      "clientWidth": 1440,
+      "scrollWidth": 1440,
+      "bodyScrollWidth": 1440
+    },
+    "mid": 1790,
+    "back": 0,
+    "nav": {
+      "links": [
+        {
+          "text": "Home",
+          "x": 505.5,
+          "right": 568.8,
+          "visible": true
+        },
+        {
+          "text": "About",
+          "x": 568.8,
+          "right": 632.6,
+          "visible": true
+        },
+        {
+          "text": "Work",
+          "x": 632.6,
+          "right": 691.6,
+          "visible": true
+        },
+        {
+          "text": "Expertise",
+          "x": 691.6,
+          "right": 777.3,
+          "visible": true
+        },
+        {
+          "text": "Thinking",
+          "x": 777.3,
+          "right": 858.5,
+          "visible": true
+        },
+        {
+          "text": "Contact",
+          "x": 858.5,
+          "right": 934.5,
+          "visible": true
+        }
+      ],
+      "brandRight": 154.4,
+      "headerBottom": 84,
+      "minX": 505.5,
+      "maxRight": 934.5
+    },
+    "focus": [
+      {
+        "tag": "a",
+        "label": "Humaan home",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "Home",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "About",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "Work",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "Expertise",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "Thinking",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "Contact",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "button",
+        "label": "Change expression",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      }
+    ],
+    "film": "slide",
+    "errors": []
+  },
+  "1521": {
+    "before": {
+      "scrollY": 0,
+      "clientWidth": 1521,
+      "scrollWidth": 1521,
+      "bodyScrollWidth": 1521
+    },
+    "mid": 1790,
+    "back": 0,
+    "nav": {
+      "links": [
+        {
+          "text": "Home",
+          "x": 546,
+          "right": 609.3,
+          "visible": true
+        },
+        {
+          "text": "About",
+          "x": 609.3,
+          "right": 673.1,
+          "visible": true
+        },
+        {
+          "text": "Work",
+          "x": 673.1,
+          "right": 732.1,
+          "visible": true
+        },
+        {
+          "text": "Expertise",
+          "x": 732.1,
+          "right": 817.8,
+          "visible": true
+        },
+        {
+          "text": "Thinking",
+          "x": 817.8,
+          "right": 899,
+          "visible": true
+        },
+        {
+          "text": "Contact",
+          "x": 899,
+          "right": 975,
+          "visible": true
+        }
+      ],
+      "brandRight": 156.6,
+      "headerBottom": 84,
+      "minX": 546,
+      "maxRight": 975
+    },
+    "focus": [
+      {
+        "tag": "a",
+        "label": "Humaan home",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "Home",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "About",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "Work",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "Expertise",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "Thinking",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "a",
+        "label": "Contact",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      },
+      {
+        "tag": "button",
+        "label": "Change expression",
+        "outline": "solid 3px rgb(129, 76, 229)",
+        "inViewport": true
+      }
+    ],
+    "film": "slide",
+    "errors": []
+  },
+  "reducedMotion": {
+    "lenis": false,
+    "drag": false,
+    "film": "none",
+    "floorAriaHidden": "true",
+    "errors": []
+  },
+  "motion": {
+    "drag": null,
+    "lenis": false
+  }
+}

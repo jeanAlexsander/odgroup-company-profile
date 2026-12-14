@@ -1,0 +1,21 @@
+﻿import { chromium } from "@playwright/test";
+const target=process.argv[2];
+const base=target==="reference"?"https://www.humaan.com/about":"http://127.0.0.1:3107/about";
+const width=Number(process.argv[3]);
+const browser=await chromium.launch();
+const page=await browser.newPage({viewport:{width,height:width>760?900:844}});
+await page.goto(base,{waitUntil:"domcontentloaded",timeout:60000});
+await page.waitForTimeout(target==="reference"?2500:1200);
+await page.evaluate(()=>document.fonts.ready);
+const out=await page.evaluate(()=>{
+  const all=[...document.querySelectorAll("h1,h2,h3,h4,h5,strong,b,span,div,p,li")];
+  const el=all.find(e=>(e.textContent||"").replace(/\s+/g," ").trim()==="Strategy & UX"&&e.children.length===0);
+  const host=el?.closest("section");
+  const ul=host?.querySelector("ul,ol");
+  const lis=[...(ul?.querySelectorAll(":scope > li")||[])];
+  const r=(e)=>{const b=e.getBoundingClientRect();return {y:+(b.y+scrollY).toFixed(2),h:+b.height.toFixed(2)}};
+  const ulcs=ul?{font:getComputedStyle(ul).fontSize,lh:getComputedStyle(ul).lineHeight,color:getComputedStyle(ul).color,opacity:getComputedStyle(ul).opacity,mt:getComputedStyle(ul).marginTop,op:getComputedStyle(ul).padding,ls:getComputedStyle(ul).letterSpacing}:null;
+  return {ulBox:ul?r(ul):null,ulStyle:ulcs,items:lis.map(li=>({t:li.textContent.trim().slice(0,30),...r(li),op:getComputedStyle(li).opacity,mt:getComputedStyle(li).marginTop,mb:getComputedStyle(li).marginBottom,pad:getComputedStyle(li).padding}))};
+});
+console.log(JSON.stringify(out,null,1));
+await browser.close();

@@ -1,0 +1,182 @@
+{
+  "target": "local",
+  "viewport": {
+    "w": 1521,
+    "h": 900,
+    "cw": 1521
+  },
+  "section": {
+    "tag": "section",
+    "cls": "block capabilities",
+    "box": {
+      "x": 0,
+      "y": 5403.42,
+      "w": 1521,
+      "h": 965.08
+    },
+    "display": "block",
+    "cols": "none",
+    "gap": "normal",
+    "margin": "0px 0px 152.1px",
+    "padding": "0px 56.277px",
+    "width": "1521px"
+  },
+  "listBox": {
+    "tag": "div",
+    "cls": "lists ",
+    "box": {
+      "x": 56.27,
+      "y": 5774.98,
+      "w": 1096.42,
+      "h": 593.52
+    },
+    "display": "grid",
+    "cols": "217.156px 228.578px 198.859px",
+    "gap": "95.5188px 80.4609px",
+    "margin": "127.764px 0px 0px",
+    "padding": "0px",
+    "width": "1096.42px"
+  },
+  "groups": [
+    {
+      "title": "Strategy & UX",
+      "titleBox": {
+        "x": 56.27,
+        "y": 5774.98,
+        "w": 217.16,
+        "h": 34.98
+      },
+      "titleFont": "30.42px",
+      "titleLH": "34.983px",
+      "hostBox": {
+        "x": 56.27,
+        "y": 5774.98,
+        "w": 217.16,
+        "h": 249
+      },
+      "hostTag": "section",
+      "hostClass": ""
+    },
+    {
+      "title": "Design",
+      "titleBox": {
+        "x": 499.33,
+        "y": 5774.98,
+        "w": 228.58,
+        "h": 34.98
+      },
+      "titleFont": "30.42px",
+      "titleLH": "34.983px",
+      "hostBox": {
+        "x": 499.33,
+        "y": 5774.98,
+        "w": 228.58,
+        "h": 249
+      },
+      "hostTag": "section",
+      "hostClass": ""
+    },
+    {
+      "title": "Development",
+      "titleBox": {
+        "x": 953.81,
+        "y": 5774.98,
+        "w": 198.86,
+        "h": 34.98
+      },
+      "titleFont": "30.42px",
+      "titleLH": "34.983px",
+      "hostBox": {
+        "x": 953.81,
+        "y": 5774.98,
+        "w": 198.86,
+        "h": 249
+      },
+      "hostTag": "section",
+      "hostClass": ""
+    },
+    {
+      "title": "Technology",
+      "titleBox": {
+        "x": 56.27,
+        "y": 6119.5,
+        "w": 217.16,
+        "h": 34.98
+      },
+      "titleFont": "30.42px",
+      "titleLH": "34.983px",
+      "hostBox": {
+        "x": 56.27,
+        "y": 6119.5,
+        "w": 217.16,
+        "h": 249
+      },
+      "hostTag": "section",
+      "hostClass": ""
+    },
+    {
+      "title": "Optimisation",
+      "titleBox": {
+        "x": 499.33,
+        "y": 6119.5,
+        "w": 228.58,
+        "h": 34.98
+      },
+      "titleFont": "30.42px",
+      "titleLH": "34.983px",
+      "hostBox": {
+        "x": 499.33,
+        "y": 6119.5,
+        "w": 228.58,
+        "h": 249
+      },
+      "hostTag": "section",
+      "hostClass": ""
+    },
+    {
+      "title": "Support",
+      "titleBox": {
+        "x": 953.81,
+        "y": 6119.5,
+        "w": 198.86,
+        "h": 34.98
+      },
+      "titleFont": "30.42px",
+      "titleLH": "34.983px",
+      "hostBox": {
+        "x": 953.81,
+        "y": 6119.5,
+        "w": 198.86,
+        "h": 249
+      },
+      "hostTag": "section",
+      "hostClass": ""
+    }
+  ],
+  "firstList": {
+    "box": {
+      "x": 56.27,
+      "y": 5843.97,
+      "w": 217.16,
+      "h": 180.02
+    },
+    "font": "20.1228px",
+    "lh": "23.1413px",
+    "color": "rgba(7, 0, 53, 0.68)",
+    "listStyle": "outside none none",
+    "margin": "0px",
+    "padding": "0px"
+  },
+  "firstLi": {
+    "box": {
+      "x": 56.27,
+      "y": 5843.97,
+      "w": 217.16,
+      "h": 23.14
+    },
+    "font": "20.1228px",
+    "lh": "23.1413px",
+    "margin": "0px",
+    "padding": "0px"
+  }
+}

@@ -1,0 +1,11 @@
+import { chromium } from "@playwright/test";
+const browser=await chromium.launch();
+const page=await browser.newPage({viewport:{width:390,height:844}});
+await page.goto("http://127.0.0.1:3107/about",{waitUntil:"domcontentloaded",timeout:60000});
+await page.waitForTimeout(1200);
+await page.evaluate(async()=>{const s=innerHeight*.7;for(let y=0;y<document.body.scrollHeight;y+=s){scrollTo(0,y);await new Promise(r=>setTimeout(r,60));}scrollTo(0,document.body.scrollHeight);});
+await page.waitForTimeout(1500);
+const d=await page.evaluate(()=>{const cta=document.querySelector(".cta");const strong=cta.querySelector("strong");const cs=e=>e?getComputedStyle(e):null;const b=e=>{const r=e.getBoundingClientRect();return {x:+r.x.toFixed(1),y:+r.y.toFixed(1),w:+r.width.toFixed(1),h:+r.height.toFixed(1)}};return {cta:b(cta),html:cta.innerHTML.slice(0,400),strong:strong?{text:strong.textContent,box:b(strong),opacity:cs(strong).opacity,transform:cs(strong).transform,color:cs(strong).color}:null,spans:[...cta.querySelectorAll("span")].map(e=>({text:e.textContent,box:b(e),opacity:cs(e).opacity}))};});
+console.log(JSON.stringify(d,null,1));
+await page.locator("footer").screenshot({path:"measurements/about/sections-after/local-footer-390-normal.png"});
+await browser.close();

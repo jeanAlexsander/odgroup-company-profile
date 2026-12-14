@@ -1,0 +1,78 @@
+{
+  "width": 390,
+  "height": 844,
+  "contentWidth": 390,
+  "scrollWidth": 390,
+  "scrollbar": 0,
+  "metrics": {
+    "hero": {
+      "h1": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 17.25,
+        "display": "block",
+        "font": "15px",
+        "lh": "17.25px",
+        "ls": "-0.6px",
+        "pad": "0px",
+        "margin": "0px",
+        "gap": "normal",
+        "cols": "none",
+        "color": "rgb(7, 0, 53)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "transform": "none",
+        "opacity": "1",
+        "radius": "0px"
+      },
+      "words": [],
+      "wordBoxes": [],
+      "directSpans": []
+    },
+    "nav": {
+      "header": null,
+      "nav": null,
+      "links": []
+    },
+    "categories": {
+      "container": null,
+      "links": []
+    },
+    "grid": {
+      "container": null,
+      "cols": null,
+      "gap": null,
+      "rowGap": null,
+      "cards": []
+    },
+    "spacing": {
+      "heroToCategories": null,
+      "categoriesToGrid": null,
+      "gridToFooter": null
+    },
+    "footer": {
+      "root": null,
+      "cta": null,
+      "locations": null,
+      "footBar": null
+    },
+    "meta": {
+      "title": "Our Work — Humaan • Local motion study",
+      "bodyBg": "rgb(222, 233, 238)",
+      "bodyFont": "15px",
+      "pageHeight": 844
+    }
+  },
+  "hover": {
+    "landscape": null,
+    "portrait": null
+  },
+  "overflow": {
+    "scrollWidthReal": 390,
+    "clientWidth": 390,
+    "maxRight": 390,
+    "innerWidth": 390
+  },
+  "consoleErrors": [],
+  "shot": "measurements\\before\\shot-local-390-0.png"
+}

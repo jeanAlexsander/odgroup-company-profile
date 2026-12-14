@@ -1,0 +1,827 @@
+{
+  "width": 390,
+  "height": 844,
+  "contentWidth": 390,
+  "scrollWidth": 390,
+  "scrollbar": 0,
+  "metrics": {
+    "hero": {
+      "h1": {
+        "x": 19.98,
+        "y": 165,
+        "w": 350.03,
+        "h": 120,
+        "display": "block",
+        "font": "40.0005px",
+        "lh": "40.0005px",
+        "ls": "normal",
+        "pad": "0px",
+        "margin": "0px",
+        "gap": "normal",
+        "cols": "none",
+        "color": "rgb(15, 29, 7)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "transform": "none",
+        "opacity": "1",
+        "radius": "0px"
+      },
+      "words": [
+        "World-class",
+        "World-class",
+        "digital",
+        "digital",
+        "products,",
+        "products,",
+        "idea",
+        "idea",
+        "to",
+        "to",
+        "execution.",
+        "execution."
+      ],
+      "wordBoxes": [
+        {
+          "text": "World-class",
+          "x": 19.98,
+          "y": 165,
+          "w": 207.5,
+          "h": 40,
+          "display": "inline-block",
+          "font": "40.0005px",
+          "lh": "40.0005px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px 7.6201px 0px 0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "none",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "World-class",
+          "x": 19.98,
+          "y": 165,
+          "w": 207.16,
+          "h": 40,
+          "display": "block",
+          "font": "40.0005px",
+          "lh": "40.0005px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "matrix(0.898268, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "digital",
+          "x": 235.09,
+          "y": 165,
+          "w": 104.61,
+          "h": 40,
+          "display": "inline-block",
+          "font": "40.0005px",
+          "lh": "40.0005px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px 7.6201px 0px 0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "none",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "digital",
+          "x": 235.09,
+          "y": 165,
+          "w": 104.86,
+          "h": 40,
+          "display": "block",
+          "font": "40.0005px",
+          "lh": "40.0005px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "matrix(0.901805, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "products,",
+          "x": 19.98,
+          "y": 205,
+          "w": 165.42,
+          "h": 40,
+          "display": "inline-block",
+          "font": "40.0005px",
+          "lh": "40.0005px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px 7.6201px 0px 0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "none",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "products,",
+          "x": 19.98,
+          "y": 205,
+          "w": 165.78,
+          "h": 40,
+          "display": "block",
+          "font": "40.0005px",
+          "lh": "40.0005px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "matrix(0.908911, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "idea",
+          "x": 193.02,
+          "y": 205,
+          "w": 73.97,
+          "h": 40,
+          "display": "inline-block",
+          "font": "40.0005px",
+          "lh": "40.0005px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px 7.6201px 0px 0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "none",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "idea",
+          "x": 193.02,
+          "y": 205,
+          "w": 74.34,
+          "h": 40,
+          "display": "block",
+          "font": "40.0005px",
+          "lh": "40.0005px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "matrix(0.913194, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "to",
+          "x": 274.59,
+          "y": 205,
+          "w": 35.2,
+          "h": 40,
+          "display": "inline-block",
+          "font": "40.0005px",
+          "lh": "40.0005px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px 7.6201px 0px 0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "none",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "to",
+          "x": 274.59,
+          "y": 205,
+          "w": 35.57,
+          "h": 40,
+          "display": "block",
+          "font": "40.0005px",
+          "lh": "40.0005px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "matrix(0.951436, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "execution.",
+          "x": 19.98,
+          "y": 245,
+          "w": 180.89,
+          "h": 40,
+          "display": "inline-block",
+          "font": "40.0005px",
+          "lh": "40.0005px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "none",
+          "opacity": "1",
+          "radius": "0px"
+        },
+        {
+          "text": "execution.",
+          "x": 19.98,
+          "y": 245,
+          "w": 180.66,
+          "h": 40,
+          "display": "block",
+          "font": "40.0005px",
+          "lh": "40.0005px",
+          "ls": "normal",
+          "pad": "0px",
+          "margin": "0px",
+          "gap": "normal",
+          "cols": "none",
+          "color": "rgb(15, 29, 7)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "transform": "matrix(0.908998, 0, 0, 1, 0, 0)",
+          "opacity": "1",
+          "radius": "0px"
+        }
+      ],
+      "directSpans": [
+        "World-class",
+        "digital",
+        "products,",
+        "idea",
+        "to",
+        "execution."
+      ]
+    },
+    "nav": {
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 165,
+        "display": "flex",
+        "font": "15px",
+        "lh": "17.25px",
+        "ls": "normal",
+        "pad": "34.5px 19.9995px 0px",
+        "margin": "0px",
+        "gap": "normal",
+        "cols": "none",
+        "color": "rgba(15, 29, 7, 0.7)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "transform": "none",
+        "opacity": "1",
+        "radius": "0px"
+      },
+      "nav": {
+        "x": 16.46,
+        "y": 775,
+        "w": 357.08,
+        "h": 39,
+        "display": "flex",
+        "font": "13.26px",
+        "lh": "15.249px",
+        "ls": "-0.5304px",
+        "pad": "7.0005px 6px",
+        "margin": "0px",
+        "gap": "normal",
+        "cols": "none",
+        "color": "rgba(15, 29, 7, 0.7)",
+        "bg": "rgba(255, 255, 255, 0.71)",
+        "transform": "matrix(1, 0, 0, 1, -178.539, 0)",
+        "opacity": "1",
+        "radius": "99px"
+      },
+      "links": [
+        {
+          "label": "Home",
+          "href": "/#top",
+          "current": null,
+          "box": {
+            "x": 22.46,
+            "y": 782,
+            "w": 50.66,
+            "h": 25,
+            "display": "grid",
+            "font": "13.26px",
+            "lh": "15.249px",
+            "ls": "-0.5304px",
+            "pad": "0px 6.63px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "37.4062px",
+            "color": "rgb(15, 29, 7)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          }
+        },
+        {
+          "label": "About",
+          "href": "#work-hero",
+          "current": null,
+          "box": {
+            "x": 73.12,
+            "y": 782,
+            "w": 50.67,
+            "h": 25,
+            "display": "grid",
+            "font": "13.26px",
+            "lh": "15.249px",
+            "ls": "-0.5304px",
+            "pad": "0px 6.63px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "37.4219px",
+            "color": "rgb(15, 29, 7)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          }
+        },
+        {
+          "label": "Work",
+          "href": "/work",
+          "current": "page",
+          "box": {
+            "x": 123.79,
+            "y": 782,
+            "w": 50.67,
+            "h": 25,
+            "display": "grid",
+            "font": "13.26px",
+            "lh": "15.249px",
+            "ls": "-0.5304px",
+            "pad": "0px 6.63px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "37.4219px",
+            "color": "rgb(144, 241, 136)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          }
+        },
+        {
+          "label": "Expertise",
+          "href": "#categories",
+          "current": null,
+          "box": {
+            "x": 174.46,
+            "y": 782,
+            "w": 68.58,
+            "h": 25,
+            "display": "grid",
+            "font": "13.26px",
+            "lh": "15.249px",
+            "ls": "-0.5304px",
+            "pad": "0px 6.63px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "55.3281px",
+            "color": "rgb(15, 29, 7)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          }
+        },
+        {
+          "label": "Thinking",
+          "href": "#work-grid",
+          "current": null,
+          "box": {
+            "x": 243.04,
+            "y": 782,
+            "w": 64.52,
+            "h": 25,
+            "display": "grid",
+            "font": "13.26px",
+            "lh": "15.249px",
+            "ls": "-0.5304px",
+            "pad": "0px 6.63px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "51.2656px",
+            "color": "rgb(15, 29, 7)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          }
+        },
+        {
+          "label": "Contact",
+          "href": "#contact",
+          "current": null,
+          "box": {
+            "x": 307.55,
+            "y": 782,
+            "w": 59.98,
+            "h": 25,
+            "display": "grid",
+            "font": "13.26px",
+            "lh": "15.249px",
+            "ls": "-0.5304px",
+            "pad": "0px 6.63px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "46.7344px",
+            "color": "rgb(15, 29, 7)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          }
+        }
+      ]
+    },
+    "categories": {
+      "container": {
+        "x": 19.98,
+        "y": 325,
+        "w": 257.04999999999995,
+        "h": 214.91999999999996
+      },
+      "links": [
+        {
+          "label": "Featured",
+          "href": "/work",
+          "current": null,
+          "cls": "",
+          "box": {
+            "x": 19.98,
+            "y": 325,
+            "w": 82.11,
+            "h": 34.98,
+            "font": "15px",
+            "pad": "0px 12px",
+            "radius": "1485px"
+          }
+        },
+        {
+          "label": "Professional Services",
+          "href": "/work?category=professional-services",
+          "current": null,
+          "cls": "",
+          "box": {
+            "x": 112.09,
+            "y": 325,
+            "w": 164.94,
+            "h": 34.98,
+            "font": "15px",
+            "pad": "0px 12px",
+            "radius": "1485px"
+          }
+        },
+        {
+          "label": "Not for Profit",
+          "href": "/work?category=not-for-profit",
+          "current": "page",
+          "cls": "is-active",
+          "box": {
+            "x": 19.98,
+            "y": 369.98,
+            "w": 107.03,
+            "h": 34.98,
+            "font": "15px",
+            "pad": "0px 12px",
+            "radius": "1485px"
+          }
+        },
+        {
+          "label": "Innovation",
+          "href": "/work?category=innovation",
+          "current": null,
+          "cls": "",
+          "box": {
+            "x": 137.02,
+            "y": 369.98,
+            "w": 92.17,
+            "h": 34.98,
+            "font": "15px",
+            "pad": "0px 12px",
+            "radius": "1485px"
+          }
+        },
+        {
+          "label": "Home & Property",
+          "href": "/work?category=property-home",
+          "current": null,
+          "cls": "",
+          "box": {
+            "x": 19.98,
+            "y": 414.97,
+            "w": 136.42,
+            "h": 34.98,
+            "font": "15px",
+            "pad": "0px 12px",
+            "radius": "1485px"
+          }
+        },
+        {
+          "label": "Education",
+          "href": "/work?category=education",
+          "current": null,
+          "cls": "",
+          "box": {
+            "x": 166.41,
+            "y": 414.97,
+            "w": 89.56,
+            "h": 34.98,
+            "font": "15px",
+            "pad": "0px 12px",
+            "radius": "1485px"
+          }
+        },
+        {
+          "label": "Health & Wellbeing",
+          "href": "/work?category=health-wellbeing",
+          "current": null,
+          "cls": "",
+          "box": {
+            "x": 19.98,
+            "y": 459.95,
+            "w": 147.28,
+            "h": 34.98,
+            "font": "15px",
+            "pad": "0px 12px",
+            "radius": "1485px"
+          }
+        },
+        {
+          "label": "Industry",
+          "href": "/work?category=industry",
+          "current": null,
+          "cls": "",
+          "box": {
+            "x": 177.27,
+            "y": 459.95,
+            "w": 77.86,
+            "h": 34.98,
+            "font": "15px",
+            "pad": "0px 12px",
+            "radius": "1485px"
+          }
+        },
+        {
+          "label": "Community & Purpose",
+          "href": "/work?category=community-purpose",
+          "current": null,
+          "cls": "",
+          "box": {
+            "x": 19.98,
+            "y": 504.94,
+            "w": 171.42,
+            "h": 34.98,
+            "font": "15px",
+            "pad": "0px 12px",
+            "radius": "1485px"
+          }
+        },
+        {
+          "label": "UI & UX",
+          "href": "/work?category=ui-ux",
+          "current": null,
+          "cls": "",
+          "box": {
+            "x": 201.41,
+            "y": 504.94,
+            "w": 73.89,
+            "h": 34.98,
+            "font": "15px",
+            "pad": "0px 12px",
+            "radius": "1485px"
+          }
+        }
+      ]
+    },
+    "grid": {
+      "container": {
+        "x": 19.98,
+        "y": 579.92,
+        "w": 350.03,
+        "h": 1524.27,
+        "display": "grid",
+        "font": "15px",
+        "lh": "17.25px",
+        "ls": "normal",
+        "pad": "0px",
+        "margin": "40.0005px 0px",
+        "gap": "49.9995px",
+        "cols": "350.031px",
+        "color": "rgba(15, 29, 7, 0.7)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "transform": "none",
+        "opacity": "1",
+        "radius": "0px"
+      },
+      "cols": "350.031px",
+      "gap": "49.9995px",
+      "rowGap": "49.9995px",
+      "cards": [
+        {
+          "slug": "national-breast-cancer-foundation",
+          "shape": "portrait",
+          "video": false,
+          "img": "/work/national-breast-cancer-foundation.webp",
+          "natural": {
+            "w": 932,
+            "h": 1402
+          },
+          "title": "National Breast Cancer Foundation",
+          "titleBox": {
+            "x": 19.98,
+            "y": 1030.69,
+            "w": 350.03,
+            "h": 24,
+            "display": "block",
+            "font": "16.0005px",
+            "lh": "24px",
+            "ls": "normal",
+            "pad": "0px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "none",
+            "color": "rgb(15, 29, 7)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          },
+          "box": {
+            "x": 19.98,
+            "y": 579.92,
+            "w": 350.03,
+            "h": 474.77
+          },
+          "ratio": 1.3564
+        },
+        {
+          "slug": "cancer-council-wa",
+          "shape": "portrait",
+          "video": false,
+          "img": "/work/cancer-council-wa.webp",
+          "natural": {
+            "w": 932,
+            "h": 1402
+          },
+          "title": "Cancer Council WA",
+          "titleBox": {
+            "x": 19.98,
+            "y": 1555.44,
+            "w": 350.03,
+            "h": 24,
+            "display": "block",
+            "font": "16.0005px",
+            "lh": "24px",
+            "ls": "normal",
+            "pad": "0px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "none",
+            "color": "rgb(15, 29, 7)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          },
+          "box": {
+            "x": 19.98,
+            "y": 1104.67,
+            "w": 350.03,
+            "h": 474.77
+          },
+          "ratio": 1.3564
+        },
+        {
+          "slug": "peoplekind",
+          "shape": "portrait",
+          "video": false,
+          "img": "/work/peoplekind.webp",
+          "natural": {
+            "w": 932,
+            "h": 1402
+          },
+          "title": "PeopleKind",
+          "titleBox": {
+            "x": 19.98,
+            "y": 2080.19,
+            "w": 350.03,
+            "h": 24,
+            "display": "block",
+            "font": "16.0005px",
+            "lh": "24px",
+            "ls": "normal",
+            "pad": "0px",
+            "margin": "0px",
+            "gap": "normal",
+            "cols": "none",
+            "color": "rgb(15, 29, 7)",
+            "bg": "rgba(0, 0, 0, 0)",
+            "transform": "none",
+            "opacity": "1",
+            "radius": "0px"
+          },
+          "box": {
+            "x": 19.98,
+            "y": 1629.42,
+            "w": 350.03,
+            "h": 474.77
+          },
+          "ratio": 1.3564
+        }
+      ]
+    },
+    "spacing": {
+      "heroToCategories": 40,
+      "categoriesToGrid": 40,
+      "gridToFooter": null
+    },
+    "footer": {
+      "root": null,
+      "cta": null,
+      "locations": null,
+      "footBar": null
+    },
+    "meta": {
+      "title": "Our Work — Humaan • Local motion study",
+      "bodyBg": "rgb(243, 243, 233)",
+      "bodyFont": "15px",
+      "pageHeight": 2144
+    }
+  },
+  "hover": {
+    "landscape": null,
+    "portrait": {
+      "before": {
+        "img": {
+          "transform": "none",
+          "opacity": "1",
+          "display": "block",
+          "visibility": "visible"
+        },
+        "video": null,
+        "title": "National Breast Cancer Foundation"
+      },
+      "after": {
+        "img": {
+          "transform": "matrix(1.035, 0, 0, 1.035, 0, 0)",
+          "opacity": "1",
+          "display": "block",
+          "visibility": "visible"
+        },
+        "video": null,
+        "title": "National Breast Cancer Foundation"
+      }
+    }
+  },
+  "overflow": {
+    "scrollWidthReal": 390,
+    "clientWidth": 390,
+    "maxRight": 390,
+    "innerWidth": 390
+  },
+  "consoleErrors": [],
+  "shot": "measurements\\filters\\not-for-profit\\shot-local-390-0.png"
+}

@@ -1,0 +1,14 @@
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+page.evaluate: TypeError: Cannot read properties of null (reading 'tagName')
+    at info (eval at evaluate (:377:30), <anonymous>:14:13)
+    at eval (eval at evaluate (:377:30), <anonymous>:75:15)
+    at UtilityScript.evaluate (<anonymous>:379:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:47)
+    at C:\1CodePerimental\Humaan-About-Codex\about-lab\tests\probe14.mjs:37:25 {
+  log: []
+}
+
+Node.js v26.13.1

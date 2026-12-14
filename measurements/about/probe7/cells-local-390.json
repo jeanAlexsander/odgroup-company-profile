@@ -1,0 +1,219 @@
+{
+  "grid": {
+    "cls": "logos",
+    "box": {
+      "x": 19.5,
+      "y": 1418.2,
+      "w": 351,
+      "h": 587.66
+    },
+    "display": "grid",
+    "cols": "114.344px 114.344px 114.344px",
+    "gap": "3.9975px",
+    "font": "6.084px",
+    "padding": "0px",
+    "margin": "0px"
+  },
+  "cells": [
+    {
+      "tag": "div",
+      "cls": "",
+      "text": "▟ TechCrunch",
+      "box": {
+        "x": 19.5,
+        "y": 1418.2,
+        "w": 114.34,
+        "h": 114.34
+      },
+      "font": "12.285px",
+      "weight": "730",
+      "family": "\"Inter Variable\", Arial, sans-serif",
+      "letterSpacing": "-0.552825px",
+      "lineHeight": "14.1278px",
+      "bg": "rgba(255, 255, 255, 0.3)",
+      "radius": "15.6px",
+      "aspect": "1 / 1",
+      "transform": "none"
+    },
+    {
+      "tag": "div",
+      "cls": "",
+      "text": "◩ SATTERLEY",
+      "box": {
+        "x": 137.83,
+        "y": 1418.2,
+        "w": 114.34,
+        "h": 114.34
+      },
+      "font": "12.285px",
+      "weight": "730",
+      "family": "\"Inter Variable\", Arial, sans-serif",
+      "letterSpacing": "-0.552825px",
+      "lineHeight": "14.1278px",
+      "bg": "rgba(255, 255, 255, 0.3)",
+      "radius": "15.6px",
+      "aspect": "1 / 1",
+      "transform": "none"
+    },
+    {
+      "tag": "div",
+      "cls": "",
+      "text": "Payto",
+      "box": {
+        "x": 256.16,
+        "y": 1418.2,
+        "w": 114.34,
+        "h": 114.34
+      },
+      "font": "12.285px",
+      "weight": "550",
+      "family": "\"Inter Variable\", Arial, sans-serif",
+      "letterSpacing": "-0.552825px",
+      "lineHeight": "14.1278px",
+      "bg": "rgba(255, 255, 255, 0.3)",
+      "radius": "15.6px",
+      "aspect": "1 / 1",
+      "transform": "none"
+    },
+    {
+      "tag": "div",
+      "cls": "",
+      "text": "▰ Trails WA",
+      "box": {
+        "x": 19.5,
+        "y": 1536.53,
+        "w": 114.34,
+        "h": 114.34
+      },
+      "font": "12.285px",
+      "weight": "730",
+      "family": "\"Inter Variable\", Arial, sans-serif",
+      "letterSpacing": "-0.552825px",
+      "lineHeight": "14.1278px",
+      "bg": "rgba(255, 255, 255, 0.3)",
+      "radius": "15.6px",
+      "aspect": "1 / 1",
+      "transform": "none"
+    },
+    {
+      "tag": "div",
+      "cls": "",
+      "text": "✿ Cancer Council",
+      "box": {
+        "x": 137.83,
+        "y": 1536.53,
+        "w": 114.34,
+        "h": 114.34
+      },
+      "font": "12.285px",
+      "weight": "730",
+      "family": "\"Inter Variable\", Arial, sans-serif",
+      "letterSpacing": "-0.552825px",
+      "lineHeight": "14.1278px",
+      "bg": "rgba(255, 255, 255, 0.3)",
+      "radius": "15.6px",
+      "aspect": "1 / 1",
+      "transform": "none"
+    },
+    {
+      "tag": "div",
+      "cls": "",
+      "text": "SUSSEX",
+      "box": {
+        "x": 256.16,
+        "y": 1536.53,
+        "w": 114.34,
+        "h": 114.34
+      },
+      "font": "12.285px",
+      "weight": "400",
+      "family": "Georgia, serif",
+      "letterSpacing": "1.59705px",
+      "lineHeight": "normal",
+      "bg": "rgba(255, 255, 255, 0.3)",
+      "radius": "15.6px",
+      "aspect": "1 / 1",
+      "transform": "none"
+    },
+    {
+      "tag": "div",
+      "cls": "",
+      "text": "Hospital Research",
+      "box": {
+        "x": 19.5,
+        "y": 1654.86,
+        "w": 114.34,
+        "h": 114.34
+      },
+      "font": "12.285px",
+      "weight": "730",
+      "family": "\"Inter Variable\", Arial, sans-serif",
+      "letterSpacing": "-0.552825px",
+      "lineHeight": "14.1278px",
+      "bg": "rgba(255, 255, 255, 0.3)",
+      "radius": "15.6px",
+      "aspect": "1 / 1",
+      "transform": "none"
+    },
+    {
+      "tag": "div",
+      "cls": "",
+      "text": "◉ AgriFutures",
+      "box": {
+        "x": 137.83,
+        "y": 1654.86,
+        "w": 114.34,
+        "h": 114.34
+      },
+      "font": "12.285px",
+      "weight": "730",
+      "family": "\"Inter Variable\", Arial, sans-serif",
+      "letterSpacing": "-0.552825px",
+      "lineHeight": "14.1278px",
+      "bg": "rgba(255, 255, 255, 0.3)",
+      "radius": "15.6px",
+      "aspect": "1 / 1",
+      "transform": "none"
+    },
+    {
+      "tag": "div",
+      "cls": "",
+      "text": "ARGYLE PINK",
+      "box": {
+        "x": 256.16,
+        "y": 1654.86,
+        "w": 114.34,
+        "h": 114.34
+      },
+      "font": "12.285px",
+      "weight": "550",
+      "family": "\"Inter Variable\", Arial, sans-serif",
+      "letterSpacing": "-0.552825px",
+      "lineHeight": "14.1278px",
+      "bg": "rgba(255, 255, 255, 0.3)",
+      "radius": "15.6px",
+      "aspect": "1 / 1",
+      "transform": "none"
+    },
+    {
+      "tag": "div",
+      "cls": "",
+      "text": "▧ Curtin University",
+      "box": {
+        "x": 19.5,
+        "y": 1773.19,
+        "w": 114.34,
+        "h": 114.34
+      },
+      "font": "12.285px",
+      "weight": "730",
+      "family": "\"Inter Variable\", Arial, sans-serif",
+      "letterSpacing": "-0.552825px",
+      "lineHeight": "14.1278px",
+      "bg": "rgba(255, 255, 255, 0.3)",
+      "radius": "15.6px",
+      "aspect": "1 / 1",
+      "transform": "none"
+    }
+  ]
+}

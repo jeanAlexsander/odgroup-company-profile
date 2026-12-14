@@ -1,0 +1,4 @@
+npm notice run about-lab@1.0.0 check
+npm notice run next typegen && tsc --noEmit
+Generating route types...
+✓ Types generated successfully

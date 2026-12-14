@@ -1,0 +1,482 @@
+{
+  "section": {
+    "box": {
+      "x": 20,
+      "y": 2497,
+      "w": 350,
+      "h": 240
+    },
+    "display": "block",
+    "cols": "none",
+    "gap": "normal",
+    "margin": "0px"
+  },
+  "nodes": [
+    {
+      "tag": "span",
+      "cls": "hidden",
+      "box": {
+        "x": 19,
+        "y": 2496,
+        "w": 1,
+        "h": 1
+      },
+      "display": "block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "-1px",
+      "padding": "0px",
+      "text": "Our [capabilities] are centred around ou"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 20,
+        "y": 2521,
+        "w": 50,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "Our"
+    },
+    {
+      "tag": "span",
+      "cls": "format",
+      "box": {
+        "x": 75.7,
+        "y": 2494,
+        "w": 153.5,
+        "h": 36
+      },
+      "display": "inline",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "capabilities"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 229.2,
+        "y": 2521,
+        "w": 42.7,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "are"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 20,
+        "y": 2551,
+        "w": 101.8,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "centred"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 127.5,
+        "y": 2551,
+        "w": 92.6,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "around"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 225.8,
+        "y": 2551,
+        "w": 43.7,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "our"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 275.2,
+        "y": 2551,
+        "w": 76.8,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "ability"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 20,
+        "y": 2581,
+        "w": 26.4,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "to"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 52.1,
+        "y": 2581,
+        "w": 87.5,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "deliver"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 145.3,
+        "y": 2581,
+        "w": 150.5,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "world-class"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 20,
+        "y": 2611,
+        "w": 117.4,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "websites"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 143.1,
+        "y": 2611,
+        "w": 48.9,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "and"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 197.7,
+        "y": 2611,
+        "w": 70.8,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "apps."
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 274.2,
+        "y": 2611,
+        "w": 77.2,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "We’re"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 20,
+        "y": 2641,
+        "w": 73.8,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "100%"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 99.5,
+        "y": 2641,
+        "w": 113.2,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "in-house"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 218.4,
+        "y": 2641,
+        "w": 48.9,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "and"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 273,
+        "y": 2641,
+        "w": 65.4,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "work"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 20,
+        "y": 2671,
+        "w": 152.1,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "end-to-end,"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 177.8,
+        "y": 2671,
+        "w": 113.6,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "ensuring"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 297.2,
+        "y": 2671,
+        "w": 64,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "each"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 20,
+        "y": 2701,
+        "w": 92.6,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "project"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 118.3,
+        "y": 2701,
+        "w": 21.2,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "is"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 145.2,
+        "y": 2701,
+        "w": 120.7,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "delivered"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 271.6,
+        "y": 2701,
+        "w": 26.4,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "to"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 303.7,
+        "y": 2701,
+        "w": 42.1,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "the"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 20,
+        "y": 2731,
+        "w": 96.3,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "highest"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 122,
+        "y": 2731,
+        "w": 122.8,
+        "h": 30
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "standard."
+    }
+  ],
+  "grid": null,
+  "cells": []
+}

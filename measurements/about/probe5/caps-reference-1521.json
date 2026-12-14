@@ -1,0 +1,482 @@
+{
+  "section": {
+    "box": {
+      "x": 56.3,
+      "y": 5511.5,
+      "w": 1146.8,
+      "h": 301.8
+    },
+    "display": "block",
+    "cols": "none",
+    "gap": "normal",
+    "margin": "0px"
+  },
+  "nodes": [
+    {
+      "tag": "span",
+      "cls": "hidden",
+      "box": {
+        "x": 55.3,
+        "y": 5510.5,
+        "w": 1,
+        "h": 1
+      },
+      "display": "block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "-1px",
+      "padding": "0px",
+      "text": "Our [capabilities] are centred around ou"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 56.3,
+        "y": 5511.5,
+        "w": 100.6,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "Our"
+    },
+    {
+      "tag": "span",
+      "cls": "format",
+      "box": {
+        "x": 168.4,
+        "y": 5504.5,
+        "w": 308.6,
+        "h": 73
+      },
+      "display": "inline",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "capabilities"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 477,
+        "y": 5511.5,
+        "w": 85.8,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "are"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 574.3,
+        "y": 5511.5,
+        "w": 204.7,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "centred"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 790.5,
+        "y": 5511.5,
+        "w": 186.3,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "around"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 988.2,
+        "y": 5511.5,
+        "w": 88,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "our"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 56.3,
+        "y": 5571.8,
+        "w": 154.4,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "ability"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 222.2,
+        "y": 5571.9,
+        "w": 53.1,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "to"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 286.8,
+        "y": 5572,
+        "w": 175.9,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "deliver"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 474.2,
+        "y": 5572.3,
+        "w": 302.7,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "world-class"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 788.4,
+        "y": 5573.1,
+        "w": 236.1,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "websites"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 1035.9,
+        "y": 5574,
+        "w": 98.3,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "and"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 56.3,
+        "y": 5634.8,
+        "w": 142.3,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "apps."
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 210.1,
+        "y": 5635.5,
+        "w": 155.3,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "We’re"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 376.9,
+        "y": 5636.4,
+        "w": 148.4,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "100%"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 536.7,
+        "y": 5637.1,
+        "w": 227.7,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "in-house"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 775.9,
+        "y": 5638.9,
+        "w": 98.3,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "and"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 885.7,
+        "y": 5639.6,
+        "w": 131.5,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "work"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 56.3,
+        "y": 5701,
+        "w": 306,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "end-to-end,"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 373.8,
+        "y": 5704.5,
+        "w": 228.5,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "ensuring"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 613.8,
+        "y": 5707.6,
+        "w": 128.8,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "each"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 754,
+        "y": 5709.3,
+        "w": 186.3,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "project"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 951.8,
+        "y": 5712.9,
+        "w": 42.6,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "is"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 56.3,
+        "y": 5774.5,
+        "w": 242.7,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "delivered"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 310.5,
+        "y": 5780.9,
+        "w": 53.1,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "to"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 375.1,
+        "y": 5782.7,
+        "w": 84.7,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "the"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 471.2,
+        "y": 5785.9,
+        "w": 193.7,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "highest"
+    },
+    {
+      "tag": "span",
+      "cls": "jVsATG_word",
+      "box": {
+        "x": 676.4,
+        "y": 5801.2,
+        "w": 246.9,
+        "h": 60.4
+      },
+      "display": "inline-block",
+      "cols": "none",
+      "gap": "normal",
+      "margin": "0px",
+      "padding": "0px",
+      "text": "standard."
+    }
+  ],
+  "grid": null,
+  "cells": []
+}

@@ -1,145 +1,175 @@
-import Link from "next/link";
-import { entities } from "../brands/data";
-import "./about.css";
+import { Hero, Reveal, TeamScene } from "./scene";
+import { Gallery, Quotes, Profiles } from "./interactions";
 
-export const metadata = { title: "Tentang Kami" };
+import { Footer } from "../footer";
 
-const values = [
-  {
-    title: "Dekat dengan orang",
-    description:
-      "Kami membangun usaha yang melayani kebutuhan sehari-hari, bukan sekadar konsep di atas kertas.",
-  },
-  {
-    title: "Konsisten dalam kualitas",
-    description:
-      "Rasa, pelayanan, dan pengalaman yang sama baiknya setiap kali orang datang kembali.",
-  },
-  {
-    title: "Tumbuh bersama daerah",
-    description:
-      "Berakar di Banyumas dan mengajak orang sekitar ikut tumbuh lewat lapangan kerja dan kemitraan.",
-  },
-  {
-    title: "Terus belajar",
-    description:
-      "Mendengar masukan pelanggan dan memperbaiki detail kecil yang membuat perbedaan besar.",
-  },
+export const metadata = { title: "About" };
+const clients = [
+  "▟ TechCrunch",
+  "◩ SATTERLEY",
+  "Payto",
+  "▰ Trails WA",
+  "✿ Cancer Council",
+  "SUSSEX",
+  "Hospital Research",
+  "◉ AgriFutures",
+  "ARGYLE PINK",
+  "▧ Curtin University",
+  "Seven West",
+  "SpaceDraft",
+  "Wesley College",
+  "CHΛLEIT",
+  "Fair Go",
 ];
-
+const disciplines = [
+  [
+    "Strategy & UX",
+    "Research",
+    "User journeys",
+    "Digital strategy",
+    "Information architecture",
+    "Product roadmaps",
+  ],
+  [
+    "Design",
+    "Interaction design",
+    "User interfaces",
+    "Prototyping",
+    "Design systems",
+    "Visual identity",
+  ],
+  [
+    "Development",
+    "Websites",
+    "Commerce",
+    "Web applications",
+    "Mobile products",
+    "Data visualisation",
+  ],
+  [
+    "Technology",
+    "React & Vue",
+    "Headless CMS",
+    "Laravel",
+    "API integrations",
+    "Automation",
+  ],
+  [
+    "Optimisation",
+    "Product reviews",
+    "Performance",
+    "Conversion",
+    "A/B testing",
+    "Continuous improvement",
+  ],
+  [
+    "Support",
+    "Delivery management",
+    "Hosting",
+    "Maintenance",
+    "Monitoring",
+    "Integrations",
+  ],
+];
+const values = [
+  [
+    "What we do",
+    "Sketch together",
+    "Ask better questions",
+    "Celebrate releases",
+    "Test the details",
+    "Share lunch on Fridays",
+    "Make time for research",
+    "Work in the open",
+    "Leave room for play",
+  ],
+  [
+    "What we don’t",
+    "Skip the prototype",
+    "Forget the reader",
+    "Design in a vacuum",
+    "Settle for default",
+    "Ignore accessibility",
+    "Build without context",
+    "Overpromise",
+    "Stop learning",
+  ],
+];
+const lists = (data: string[][]) => (
+  <div className={"lists " + (data.length === 2 ? "values" : "")}>
+    {data.map(([title, ...items]) => (
+      <section key={title} data-reveal="left">
+        <h3>{title}</h3>
+        <ul>
+          {items.map((s) => (
+            <li key={s}>{s}</li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+);
 export default function About() {
   return (
-    <main className="about-page">
-      <section className="about-hero" aria-labelledby="about-title">
-        <div>
-          <span className="eyebrow">Tentang Oemah Daun Groups</span>
-          <h1 id="about-title">
-            Satu grup, <span>lima cerita yang saling menguatkan.</span>
-          </h1>
-          <p>
-            Kami adalah kelompok usaha yang berangkat dari Purwokerto.
-            Berbagai bidang yang kami jalani berbeda, tetapi tujuannya sama:
-            menghadirkan pengalaman yang hangat dan bisa dirasakan langsung.
-          </p>
+    <>
+      <main className="about-page">
+        <Hero />
+        <Gallery />
+        <section className="block" id="clients">
+          <Reveal>
+            Since 2010, we’ve partnered with <em>clients</em> across industries
+            to make digital experiences that matter to the people who use them.
+          </Reveal>
+          <div className="logos">
+            {clients.map((c) => (
+              <div key={c} data-reveal="up">{c}</div>
+            ))}
+          </div>
+        </section>
+        <section className="block capabilities" id="expertise">
+          <Reveal>
+            Our <em>capabilities</em> bring strategy, design and engineering to
+            the same table. We work together from the first sketch through
+            launch, and stay involved as products grow.
+          </Reveal>
+          {lists(disciplines)}
+        </section>
+        <div className="blue">
+          <Quotes />
+          <TeamScene />
+          <Reveal>
+            We’re a team of makers, thinkers and explorers. Some of us sing in
+            the theatre. All of us bring curiosity to the studio, finding new
+            ways to make digital products that connect with people.
+          </Reveal>
         </div>
-        <div className="about-hero-images" aria-hidden="true">
-          <img src="/brands/oemah-daun-cafe-resto/hero.jpg" alt="" width={1200} height={800} />
-          <img src="/brands/table-nine/hero.jpg" alt="" width={1200} height={800} />
+        <Profiles />
+        <div className="careers">
+          <a href="mailto:studio@example.com?subject=Careers">
+            Interested in joining the team? <b>Careers ↗</b>
+          </a>
         </div>
-      </section>
-
-      <section className="about-section" aria-labelledby="about-story-title">
-        <div className="about-section-head">
-          <span className="eyebrow">Cerita kami</span>
-          <h2 id="about-story-title">Berawal dari keinginan sederhana.</h2>
-        </div>
-        <div className="about-story-body">
-          <p className="lead">
-            Membuat tempat yang nyaman untuk orang berkumpul, makan, beristirahat,
-            dan menjalani hari dengan lebih tenang.
-          </p>
-          <p>
-            Oemah Daun Groups tumbuh dari usaha kecil yang dibangun dengan
-            cara sederhana: memperhatikan kebutuhan orang di sekitar, lalu
-            menjawabnya dengan pelayanan yang jujur. Dapur yang menghasilkan
-            makanan wangi, meja yang dipakai keluarga berkumpul, kamar yang
-            menyambut tamu setelah perjalanan panjang — semuanya berangkat dari
-            perhatian pada hal-hal sederhana itu.
-          </p>
-          <p>
-            Kini kami merangkum lima entitas dengan karakter berbeda: Nava
-            Hotel, Ayam Goreng Oemah Wangi, Oemah Daun Cafe &amp; Resto, Table
-            Nine Resto, dan Multy Celuler. Masing-masing berjalan dengan
-            identitasnya sendiri, tetapi berbagi semangat yang sama dalam
-            merawat kepercayaan pelanggan.
-          </p>
-          <p className="about-note">
-            Kronologi berdirinya grup dan tahun masing-masing entitas masih
-            perlu dilengkapi dengan data resmi.
-          </p>
-        </div>
-      </section>
-
-      <section className="about-section tinted" aria-labelledby="about-direction-title">
-        <div className="about-section-head">
-          <span className="eyebrow">Arah kami</span>
-          <h2 id="about-direction-title">Visi &amp; misi</h2>
-        </div>
-        <div className="direction-grid">
-          <article>
-            <h3>Visi</h3>
-            <p>
-              Menjadi kelompok usaha lokal yang dikenal karena pengalaman hangat,
-              kualitas yang konsisten, dan kehadiran yang bermanfaat bagi
-              masyarakat sekitar.
-            </p>
-          </article>
-          <article>
-            <h3>Misi</h3>
-            <ul>
-              <li>Menghadirkan produk dan layanan yang relevan dengan kebutuhan sehari-hari.</li>
-              <li>Merawat kualitas setiap entitas agar pelanggan ingin kembali.</li>
-              <li>Membuka peluang kerja dan kemitraan di lingkungan sekitar.</li>
-              <li>Belajar terus dari pelanggan dan memperbaiki detail layanan.</li>
-            </ul>
-          </article>
-        </div>
-      </section>
-
-      <section className="about-section" aria-labelledby="about-values-title">
-        <div className="about-section-head">
-          <span className="eyebrow">Nilai kami</span>
-          <h2 id="about-values-title">Hal yang kami jaga.</h2>
-        </div>
-        <div className="values-grid">
-          {values.map((value, index) => (
-            <article key={value.title}>
-              <span>{String(index + 1).padStart(2, "0")}</span>
-              <h3>{value.title}</h3>
-              <p>{value.description}</p>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section className="about-section tinted" aria-labelledby="about-entities-title">
-        <div className="about-section-head">
-          <span className="eyebrow">Portofolio grup</span>
-          <h2 id="about-entities-title">Lima entitas yang kami naungi.</h2>
-        </div>
-        <div className="about-entity-list">
-          {entities.map((entity) => (
-            <Link key={entity.slug} href={`/brands/${entity.slug}`}>
-              <span>{entity.sector}</span>
-              <strong>{entity.name}</strong>
-              <span aria-hidden="true">↗</span>
-            </Link>
-          ))}
-        </div>
-        <Link className="button" href="/brands">
-          Jelajahi entitas <span aria-hidden="true">→</span>
-        </Link>
-      </section>
-    </main>
+        <section className="block awards">
+          <Reveal>
+            What matters most is how well our work serves our clients. Along the
+            way, we’ve also received <em>recognition</em> from the design
+            community.
+          </Reveal>
+          <div className="logos">
+            {["AWA", "Good Design", "Webby", "Awwwards", "FWA"].map((t) => (
+              <div key={t} data-reveal="up">{t}</div>
+            ))}
+          </div>
+        </section>
+        <section className="block" id="values">
+          <Reveal>
+            Above all, we believe in <em>relationships.</em> The way we work
+            together shapes what we make together.
+          </Reveal>
+          {lists(values)}
+        </section>
+      </main>
+      <Footer />
+    </>
   );
 }

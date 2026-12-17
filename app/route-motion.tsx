@@ -1,7 +1,10 @@
 "use client";
 
+import { MotionConfig } from "framer-motion";
 import { usePathname } from "next/navigation";
 import { useLayoutEffect, useRef } from "react";
+import { Effects } from "./about/scene";
+import { finishPageTurn } from "./page-link";
 
 export function RouteMotion({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -9,29 +12,52 @@ export function RouteMotion({ children }: { children: React.ReactNode }) {
   const content = useRef<HTMLDivElement>(null);
 
   useLayoutEffect(() => {
-    if (previousPath.current === pathname) return;
+    const root = content.current!;
+    const changed = previousPath.current !== pathname;
     previousPath.current = pathname;
+    const preference = matchMedia("(prefers-reduced-motion: reduce)");
+    const snapshot = finishPageTurn(pathname);
+    const entrance = changed && !snapshot && !preference.matches && !location.hash
+      ? root.animate([{ opacity: 0 }, { opacity: 1 }], {
+          duration: 300, easing: "ease-out",
+        })
+      : null;
 
-    const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
-    if (preference.matches || window.location.hash) return;
-
-    const animation = content.current?.animate?.(
-      [
-        { opacity: 0.65, transform: "translateY(12px)" },
-        { opacity: 1, transform: "translateY(0)" },
-      ],
-      { duration: 280, easing: "cubic-bezier(0.22, 1, 0.36, 1)" },
-    );
-    const onPreferenceChange = () => {
-      if (preference.matches) animation?.cancel();
+    const show: IntersectionObserverCallback = (entries, observer) => {
+      for (const { target, isIntersecting, intersectionRatio } of entries) {
+        if (isIntersecting && intersectionRatio >= observer.thresholds[0]) {
+          target.setAttribute("data-shown", "");
+          observer.unobserve(target);
+        }
+      }
     };
+    const observer = new IntersectionObserver(show, { rootMargin: "0px 0px -5%" });
+    const headline = new IntersectionObserver(show, { threshold: .9 });
 
-    preference.addEventListener("change", onPreferenceChange);
+    const sync = () => {
+      if (preference.matches) entrance?.cancel();
+      root.querySelectorAll("[data-reveal]:not([data-shown])").forEach((el) => {
+        if (preference.matches) el.setAttribute("data-shown", "");
+        else if (el.matches(".hero .line")) headline.observe(el);
+        else observer.observe(el);
+      });
+    };
+    sync();
+    root.dataset.enhanced = "";
+    preference.addEventListener("change", sync);
     return () => {
-      animation?.cancel();
-      preference.removeEventListener("change", onPreferenceChange);
+      delete root.dataset.enhanced;
+      observer.disconnect();
+      headline.disconnect();
+      entrance?.cancel();
+      preference.removeEventListener("change", sync);
     };
   }, [pathname]);
 
-  return <div ref={content} className="route-content">{children}</div>;
+  return (
+    <MotionConfig reducedMotion="user">
+      <Effects key={pathname} />
+      <div ref={content} className="route-content">{children}</div>
+    </MotionConfig>
+  );
 }

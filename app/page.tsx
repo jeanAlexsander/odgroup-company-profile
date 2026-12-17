@@ -1,128 +1,72 @@
-import Link from "next/link";
-import { entities } from "./brands/data";
-import { CountUp } from "./brands/motion";
+import Link from "./page-link";
+import { Footer } from "./footer";
+import { Letters } from "./letters";
+import { WorkCard } from "./work/card";
+import { projects } from "./work/data";
+import { Feed, Reel, Stat } from "./home-motion";
+import { stories } from "./thinking/stories";
+import { Cover } from "./thinking/cover";
+import "./work/work.css";
 import "./home.css";
-import "./brands/themes.css";
+
+const featured = ["trails-wa-mobile-app", "loam", "peoplekind", "exposing-surveillance"];
 
 export default function Home() {
   return (
-    <main className="home">
-      <section className="home-hero" aria-labelledby="home-title">
-        <div className="home-hero-copy">
-          <span className="eyebrow">Oemah Daun Groups · Purwokerto</span>
-          <h1 id="home-title">
-            Lima usaha, <span>satu semangat.</span>
+    <>
+      <main className="home">
+        <section className="home-hero">
+          <h1 data-reveal="words">
+            <Letters text="Extraordinary" /><br />
+            <Letters text="Digital Experiences" start={13} />
           </h1>
-          <p>
-            Dari kamar hotel, meja makan, sampai etalase handphone — kami
-            membangun usaha yang dekat dengan keseharian orang.
-          </p>
-          <div className="home-actions">
-            <Link className="button" href="/brands">
-              Jelajahi entitas <span aria-hidden="true">↗</span>
-            </Link>
-            <Link className="text-link" href="/about">
-              Tentang grup <span aria-hidden="true">→</span>
-            </Link>
-          </div>
-        </div>
-        <div className="home-mosaic" aria-hidden="true">
-          {entities.map((entity) => (
-            <img
-              key={entity.slug}
-              src={entity.heroImage}
-              alt=""
-              width={1200}
-              height={800}
-              loading="lazy"
-            />
-          ))}
-        </div>
-      </section>
-
-      <section className="home-entities" id="entitas" aria-labelledby="entities-title">
-        <div className="section-heading">
-          <div>
-            <span className="eyebrow">Portofolio kami</span>
-            <h2 id="entities-title">Lima entitas, satu grup.</h2>
-          </div>
-          <Link className="text-link" href="/brands">
-            Lihat semua <span aria-hidden="true">↗</span>
-          </Link>
-        </div>
-        <div className="entity-grid">
-          {entities.map((entity, index) => (
-            <Link
-              className="entity-card"
-              key={entity.slug}
-              href={`/brands/${entity.slug}`}
-              data-theme={entity.theme}
-              style={{ ["--entity-accent" as string]: entity.accent }}
-            >
-              <div className="entity-card-image">
-                <img
-                  src={entity.heroImage}
-                  alt=""
-                  width={1200}
-                  height={800}
-                  loading="lazy"
-                />
-                <span className="entity-number">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-              </div>
-              <div className="entity-card-body">
-                <span className="entity-sector">{entity.sector}</span>
-                <h3>{entity.name}</h3>
-                <p>{entity.tagline}</p>
-                <span className="entity-arrow" aria-hidden="true">
-                  ↗
-                </span>
-              </div>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      <section className="home-about" aria-labelledby="home-about-title">
-        <div>
-          <span className="eyebrow">Tentang grup</span>
-          <h2 id="home-about-title">
-            Tumbuh dari kebutuhan sederhana: membuat tempat yang nyaman untuk
-            orang.
+        </section>
+        <Reel />
+        <section className="showcase">
+          <h2 data-reveal="words">
+            <Letters text="We design, build and ship world-class digital products for forward-thinking brands." />
           </h2>
-        </div>
-        <div className="home-about-side">
-          <p>
-            Oemah Daun Groups merangkum usaha yang berbeda-beda dalam satu
-            semangat yang sama: menghadirkan pengalaman yang hangat, jujur, dan
-            bisa dirasakan langsung oleh orang yang kita layani.
-          </p>
-          <Link className="button" href="/about">
-            Kenali kami <span aria-hidden="true">→</span>
-          </Link>
-        </div>
-        <div className="home-stats">
-          <div>
-            <strong>
-              <CountUp value={5} />
-            </strong>
-            <span>Entitas usaha</span>
+          <div className="client-strip" data-reveal="up">
+            {["TechCrunch", "SUSSEX", "Trails WA", "Curtin University", "Payto"].map(name => <span key={name}>{name}</span>)}
           </div>
-          <div>
-            <strong>
-              <CountUp value={4} />
-            </strong>
-            <span>Sektor usaha</span>
+          <div className="work-grid">
+            {featured.map((slug, i) => (
+              <WorkCard key={slug} project={projects.find(project => project.slug === slug)!} index={i} />
+            ))}
           </div>
-          <div>
-            <strong>
-              <CountUp value={1} />
-            </strong>
-            <span>Kampung halaman: Purwokerto</span>
+          <Link href="/work" className="action">View all work <span aria-hidden>→</span></Link>
+        </section>
+        <section className="home-studio">
+          <h2 data-reveal="words"><Letters text="Great work for great people." /></h2>
+          <div className="studio-grid">
+            <div data-reveal="up">
+              <p>We bring strategists, designers and developers together to make the things people use every day feel easier.</p>
+              <p>From sketches on a whiteboard to the first week after launch, the same team works with you all the way through.</p>
+              <Link className="action" href="/about">About us <span aria-hidden>→</span></Link>
+            </div>
+            <img src="/study/team.webp" alt="Our studio team" loading="lazy" data-reveal="up" />
           </div>
-        </div>
-      </section>
-    </main>
+          <div className="studio-stats">
+            <div data-reveal="left"><Stat value={100} suffix="%"/>Independent studio</div>
+            <div data-reveal="left"><Stat value={16}/>Years making digital products</div>
+            <div data-reveal="left"><Stat value={20}/>People in the studio</div>
+          </div>
+        </section>
+        <section className="news">
+          <h2 data-reveal="up">What's New</h2>
+          <Feed>
+            {stories.map(story => (
+              <Link href={"/thinking#" + story.slug} key={story.slug} data-reveal="left">
+                <Cover story={story} />
+                <small>{story.topic}　·　{story.date}</small>
+                <h3>{story.title}</h3>
+                <span>Read Article　→</span>
+              </Link>
+            ))}
+          </Feed>
+        </section>
+      </main>
+      <Footer />
+    </>
   );
 }

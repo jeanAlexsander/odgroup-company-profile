@@ -1,0 +1,23 @@
+.story-cover {
+  container-type:inline-size;
+  display:grid; place-items:center; width:100%; height:100%; overflow:hidden;
+  background:#fcf5ed;
+}
+.story-cover span {
+  display:block; font-weight:850; font-size:66cqw; line-height:.83; letter-spacing:-.1em;
+  padding-right:.09em; color:#ffdf56;
+}
+.story-cover[data-cover="digital-experience"] span {
+  width:1.22em; word-break:break-all; font-size:64cqw; font-variant-numeric:tabular-nums;
+  background:repeating-linear-gradient(145deg,#124730,#62a471 10%,#c7ddeb 16%,#c37248 23%,#1c332e 27%,#bca78e 39%,#182c29 51%);
+  background-clip:text; color:transparent;
+}
+.story-cover[data-cover="working-in-motion"] { background:#3a2783; }
+.story-cover[data-cover="editing-experience"] { background:#fe805a; }
+.story-cover[data-cover="editing-experience"] span { color:#512803; font:italic 54cqw Georgia,serif; }
+.story-cover[data-cover="finding-a-route"] { background:#9ef490; }
+.story-cover[data-cover="finding-a-route"] span { color:#144536; font-size:110cqw; }
+.story-cover[data-cover="small-systems"] { background:#fabed3; }
+.story-cover[data-cover="small-systems"] span { color:#c23618; font-size:89cqw; }
+.story-cover[data-cover="speed"] { background:#13131f; }
+.story-cover[data-cover="speed"] span { color:#89f6e9; }

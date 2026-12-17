@@ -1,69 +1,128 @@
 import Link from "next/link";
-import { Footer } from "./about/interactions";
-import { Effects } from "./about/scene";
-import { projects } from "./work/data";
+import { entities } from "./brands/data";
+import { CountUp } from "./brands/motion";
 import "./home.css";
-
-const featuredSlugs = ["trails-wa-mobile-app", "loam", "peoplekind"];
-const featured = projects.filter(({ slug }) => featuredSlugs.includes(slug));
+import "./brands/themes.css";
 
 export default function Home() {
   return (
-    <>
-      <Effects />
-      <main className="home">
-        <section className="home-hero" aria-labelledby="home-title">
+    <main className="home">
+      <section className="home-hero" aria-labelledby="home-title">
+        <div className="home-hero-copy">
+          <span className="eyebrow">Oemah Daun Groups · Purwokerto</span>
           <h1 id="home-title">
-            Digital experiences <span>built with care</span>
+            Lima usaha, <span>satu semangat.</span>
           </h1>
-          <img
-            className="home-showcase"
-            src="/home/showcase.webp"
-            alt="A tablet and phone displaying an illustrated terrain map"
-            width={1536}
-            height={1024}
-            fetchPriority="high"
-          />
-        </section>
-
-        <section className="home-projects" aria-labelledby="home-projects-title">
-          <div className="home-section-heading">
-            <h2 id="home-projects-title">Selected work</h2>
-            <Link className="home-action" href="/work">
-              View all work <span aria-hidden="true">↗</span>
+          <p>
+            Dari kamar hotel, meja makan, sampai etalase handphone — kami
+            membangun usaha yang dekat dengan keseharian orang.
+          </p>
+          <div className="home-actions">
+            <Link className="button" href="/brands">
+              Jelajahi entitas <span aria-hidden="true">↗</span>
+            </Link>
+            <Link className="text-link" href="/about">
+              Tentang grup <span aria-hidden="true">→</span>
             </Link>
           </div>
-          <div className="home-project-grid">
-            {featured.map(({ slug, title, shape }) => (
-              <Link className="home-project" key={slug} href={`/work/${slug}`}>
+        </div>
+        <div className="home-mosaic" aria-hidden="true">
+          {entities.map((entity) => (
+            <img
+              key={entity.slug}
+              src={entity.heroImage}
+              alt=""
+              width={1200}
+              height={800}
+              loading="lazy"
+            />
+          ))}
+        </div>
+      </section>
+
+      <section className="home-entities" id="entitas" aria-labelledby="entities-title">
+        <div className="section-heading">
+          <div>
+            <span className="eyebrow">Portofolio kami</span>
+            <h2 id="entities-title">Lima entitas, satu grup.</h2>
+          </div>
+          <Link className="text-link" href="/brands">
+            Lihat semua <span aria-hidden="true">↗</span>
+          </Link>
+        </div>
+        <div className="entity-grid">
+          {entities.map((entity, index) => (
+            <Link
+              className="entity-card"
+              key={entity.slug}
+              href={`/brands/${entity.slug}`}
+              data-theme={entity.theme}
+              style={{ ["--entity-accent" as string]: entity.accent }}
+            >
+              <div className="entity-card-image">
                 <img
-                  src={`/work/${slug}.webp`}
+                  src={entity.heroImage}
                   alt=""
-                  width={shape === "landscape" ? 1452 : 932}
-                  height={shape === "landscape" ? 890 : 1402}
+                  width={1200}
+                  height={800}
                   loading="lazy"
                 />
-                <h3>{title}</h3>
-                <span aria-hidden="true">↗</span>
-              </Link>
-            ))}
-          </div>
-        </section>
-
-        <section className="home-studio" aria-labelledby="home-studio-title">
-          <h2 id="home-studio-title">Meet the studio</h2>
-          <div>
-            <p>
-              We bring strategy, design and development together to create
-              websites and products that are easier to use.
-            </p>
-            <Link className="home-action" href="/about">
-              About us <span aria-hidden="true">↗</span>
+                <span className="entity-number">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+              </div>
+              <div className="entity-card-body">
+                <span className="entity-sector">{entity.sector}</span>
+                <h3>{entity.name}</h3>
+                <p>{entity.tagline}</p>
+                <span className="entity-arrow" aria-hidden="true">
+                  ↗
+                </span>
+              </div>
             </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="home-about" aria-labelledby="home-about-title">
+        <div>
+          <span className="eyebrow">Tentang grup</span>
+          <h2 id="home-about-title">
+            Tumbuh dari kebutuhan sederhana: membuat tempat yang nyaman untuk
+            orang.
+          </h2>
+        </div>
+        <div className="home-about-side">
+          <p>
+            Oemah Daun Groups merangkum usaha yang berbeda-beda dalam satu
+            semangat yang sama: menghadirkan pengalaman yang hangat, jujur, dan
+            bisa dirasakan langsung oleh orang yang kita layani.
+          </p>
+          <Link className="button" href="/about">
+            Kenali kami <span aria-hidden="true">→</span>
+          </Link>
+        </div>
+        <div className="home-stats">
+          <div>
+            <strong>
+              <CountUp value={5} />
+            </strong>
+            <span>Entitas usaha</span>
           </div>
-        </section>
-      </main>
-      <Footer />
-    </>
+          <div>
+            <strong>
+              <CountUp value={4} />
+            </strong>
+            <span>Sektor usaha</span>
+          </div>
+          <div>
+            <strong>
+              <CountUp value={1} />
+            </strong>
+            <span>Kampung halaman: Purwokerto</span>
+          </div>
+        </div>
+      </section>
+    </main>
   );
 }

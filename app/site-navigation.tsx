@@ -3,78 +3,55 @@
 import { motion, useReducedMotion } from "framer-motion";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+
+const links = [
+  ["Beranda", "/"],
+  ["Tentang", "/about"],
+  ["Entitas", "/brands"],
+  ["Kontak", "/contact"],
+] as const;
 
 export function SiteNavigation() {
   const pathname = usePathname();
   const reduceMotion = useReducedMotion();
-  const [smiling, setSmiling] = useState(false);
-  const isHome = pathname === "/";
-  const isAbout = pathname === "/about";
-  const isWork = pathname === "/work" || pathname.startsWith("/work/");
-  const active = isHome ? "Home" : isAbout ? "About" : isWork ? "Work" : null;
-  const hasLocalContact = isHome || isAbout || pathname === "/work";
-  const links = [
-    ["Home", "/"],
-    ["About", "/about"],
-    ["Work", "/work"],
-    ["Expertise", isAbout ? "#expertise" : "/about#expertise"],
-    ["Thinking", isAbout ? "#values" : "/about#values"],
-    ["Contact", hasLocalContact ? "#contact" : "/work#contact"],
-  ];
+  const current =
+    pathname === "/"
+      ? "/"
+      : pathname.startsWith("/brands")
+        ? "/brands"
+        : pathname.startsWith("/about")
+          ? "/about"
+          : pathname.startsWith("/contact")
+            ? "/contact"
+            : null;
 
   return (
     <header id="top" className="site-header">
-      <Link className="brand" href="/" aria-label="Humaan home">
-        humaan
+      <Link className="brand" href="/" aria-label="Oemah Daun Groups — Beranda">
+        <span className="brand-mark" aria-hidden>
+          ✳
+        </span>
+        <span>Oemah Daun Groups</span>
       </Link>
-      <nav className="site-navigation" aria-label="Main navigation">
-        {links.map(([name, href]) => {
-          const NavLink = href.startsWith("#") ? "a" : Link;
-          return (
-            <NavLink
-              key={name}
-              href={href}
-              aria-current={name === active ? "page" : undefined}
-            >
-              {name === active && (
-                <motion.i
-                  aria-hidden="true"
-                  layoutId="navIndicator"
-                  initial={false}
-                  transition={
-                    reduceMotion
-                      ? { duration: 0 }
-                      : { type: "spring", stiffness: 490, damping: 38 }
-                  }
-                />
-              )}
-              <span>{name}</span>
-            </NavLink>
-          );
-        })}
+      <nav className="site-navigation" aria-label="Navigasi utama">
+        {links.map(([name, href]) => (
+          <Link key={href} href={href} aria-current={current === href ? "page" : undefined}>
+            {current === href && (
+              <motion.i
+                aria-hidden="true"
+                layoutId="navIndicator"
+                initial={false}
+                transition={
+                  reduceMotion
+                    ? { duration: 0 }
+                    : { type: "spring", stiffness: 490, damping: 38 }
+                }
+              />
+            )}
+            <span>{name}</span>
+          </Link>
+        ))}
       </nav>
-      <button
-        type="button"
-        className="face"
-        onClick={() => setSmiling((current) => !current)}
-        aria-label="Change expression"
-        aria-pressed={smiling}
-      >
-        <motion.svg
-          aria-hidden="true"
-          animate={{ rotate: smiling && !reduceMotion ? 360 : 0 }}
-          viewBox="0 0 44 42"
-          stroke="currentColor"
-          strokeWidth="4"
-          fill="none"
-        >
-          <path d="M22 2v20h-9" />
-          <circle cx="7" cy="11" r="3" />
-          <circle cx="37" cy="11" r="3" />
-          <path d={smiling ? "M6 24Q22 49 38 24" : "M5 21Q5 37 21 37"} />
-        </motion.svg>
-      </button>
     </header>
   );
 }

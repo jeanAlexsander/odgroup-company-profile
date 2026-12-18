@@ -1,19 +1,29 @@
 import type { Metadata } from "next";
+import type { CSSProperties, ReactNode } from "react";
+import { Letters } from "../../letters";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { entities, getEntity } from "../data";
 import { LightboxGallery } from "../lightbox";
 import {
   HeroStage,
-  HeroTitle,
   ParallaxImage,
-  Reveal,
-  Stagger,
-  StaggerItem,
   Ticker,
 } from "../motion";
 import "../brands.css";
 import "../themes.css";
+
+function Reveal({ children, className, delay = 0 }: {
+  children: ReactNode;
+  className?: string;
+  delay?: number;
+}) {
+  return (
+    <div className={className} data-reveal="up" style={{ "--delay": delay + "s" } as CSSProperties}>
+      {children}
+    </div>
+  );
+}
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -54,7 +64,7 @@ export default async function EntityPage({ params }: Props) {
         <section className="entity-hero" aria-labelledby="entity-title">
         <div className="entity-hero-copy">
           <span className="eyebrow">{entity.sector}</span>
-          <HeroTitle id="entity-title" text={entity.name} />
+          <h1 id="entity-title" data-reveal="words"><Letters text={entity.name} /></h1>
           <Reveal delay={0.2}>
             <p>{entity.tagline}</p>
           </Reveal>
@@ -131,15 +141,15 @@ export default async function EntityPage({ params }: Props) {
           <span className="eyebrow">Penawaran</span>
           <h2 id="entity-offer-title">Yang kami tawarkan</h2>
         </Reveal>
-        <Stagger className="highlight-grid">
+        <div className="highlight-grid">
           {entity.highlights.map((highlight, index) => (
-            <StaggerItem as="article" className="highlight-card" key={highlight.title}>
+            <article data-reveal="up" className="highlight-card" key={highlight.title}>
               <span>{String(index + 1).padStart(2, "0")}</span>
               <h3>{highlight.title}</h3>
               <p>{highlight.description}</p>
-            </StaggerItem>
+            </article>
           ))}
-        </Stagger>
+        </div>
       </section>
 
       <section
@@ -152,14 +162,14 @@ export default async function EntityPage({ params }: Props) {
           <span className="eyebrow">Katalog</span>
           <h2 id="entity-catalog-title">{entity.catalogLabel}</h2>
         </Reveal>
-        <Stagger className="catalog-list">
+        <ul className="catalog-list">
           {entity.catalog.map((item, index) => (
-            <StaggerItem as="li" key={item}>
+            <li data-reveal="up" key={item}>
               <span>{String(index + 1).padStart(2, "0")}</span>
               {item}
-            </StaggerItem>
+            </li>
           ))}
-        </Stagger>
+        </ul>
       </section>
 
       <section
@@ -247,17 +257,17 @@ export default async function EntityPage({ params }: Props) {
           <span className="eyebrow">Jelajahi lagi</span>
           <h2 id="entity-others-title">Entitas lain dalam grup</h2>
         </Reveal>
-        <Stagger className="others-grid">
+        <div className="others-grid">
           {others.map((item) => (
-            <StaggerItem key={item.slug}>
+            <div data-reveal="up" key={item.slug}>
               <Link href={`/brands/${item.slug}`}>
                 <span>{item.sector}</span>
                 <strong>{item.name}</strong>
                 <span aria-hidden="true">↗</span>
               </Link>
-            </StaggerItem>
+            </div>
           ))}
-        </Stagger>
+        </div>
         <div style={{ marginTop: 40 }}>
           <Link className="button" href="/brands">
             Lihat semua entitas <span aria-hidden="true">→</span>

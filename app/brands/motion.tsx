@@ -15,165 +15,7 @@ import { useEffect, useRef } from "react";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
-export function HeroTitle({ id, text }: { id: string; text: string }) {
-  const reduce = useReducedMotion();
-  const words = text.split(" ");
-  return (
-    <motion.h1
-      id={id}
-      initial={reduce ? false : "hidden"}
-      animate={reduce ? undefined : "show"}
-      variants={{
-        hidden: {},
-        show: { transition: { staggerChildren: 0.09, delayChildren: 0.06 } },
-      }}
-    >
-      {words.map((word, index) => (
-        <motion.span
-          className="hero-word"
-          key={`${word}-${index}`}
-          variants={{
-            hidden: { opacity: 0, y: "0.8em", rotate: 4 },
-            show: {
-              opacity: 1,
-              y: 0,
-              rotate: 0,
-              transition: { duration: 0.72, ease },
-            },
-          }}
-        >
-          {word}
-        </motion.span>
-      ))}
-    </motion.h1>
-  );
-}
-
-export function Reveal({
-  children,
-  className,
-  delay = 0,
-  blur = false,
-}: {
-  children: React.ReactNode;
-  className?: string;
-  delay?: number;
-  blur?: boolean;
-}) {
-  const reduce = useReducedMotion();
-  return (
-    <motion.div
-      className={className}
-      initial={
-        reduce
-          ? false
-          : { opacity: 0, y: 38, filter: blur ? "blur(10px)" : "blur(0px)" }
-      }
-      whileInView={
-        reduce ? undefined : { opacity: 1, y: 0, filter: "blur(0px)" }
-      }
-      viewport={{ once: true, amount: 0.18 }}
-      transition={{ duration: 0.78, delay, ease }}
-    >
-      {children}
-    </motion.div>
-  );
-}
-
-export function Stagger({
-  children,
-  className,
-}: {
-  children: React.ReactNode;
-  className?: string;
-}) {
-  const reduce = useReducedMotion();
-  return (
-    <motion.div
-      className={className}
-      initial={reduce ? false : "hidden"}
-      whileInView={reduce ? undefined : "show"}
-      viewport={{ once: true, amount: 0.12 }}
-      variants={{
-        hidden: {},
-        show: { transition: { staggerChildren: 0.07 } },
-      }}
-    >
-      {children}
-    </motion.div>
-  );
-}
-
-type ItemTag = "div" | "li" | "article" | "figure";
-
-const tags = {
-  div: motion.div,
-  li: motion.li,
-  article: motion.article,
-  figure: motion.figure,
-};
-
-export function StaggerItem({
-  children,
-  className,
-  as = "div",
-}: {
-  children: React.ReactNode;
-  className?: string;
-  as?: ItemTag;
-}) {
-  const reduce = useReducedMotion();
-  const Tag = tags[as] as typeof motion.div;
-  return (
-    <Tag
-      className={className}
-      variants={
-        reduce
-          ? undefined
-          : {
-              hidden: { opacity: 0, y: 26, scale: 0.985 },
-              show: {
-                opacity: 1,
-                y: 0,
-                scale: 1,
-                transition: { duration: 0.55, ease },
-              },
-            }
-      }
-    >
-      {children}
-    </Tag>
-  );
-}
-
 type ImageEffect = "clip" | "tilt" | "blur" | "scan" | "burn" | "none";
-
-const imageEffects: Record<
-  ImageEffect,
-  { initial: Record<string, string | number>; animate: Record<string, string | number> }
-> = {
-  clip: {
-    initial: { clipPath: "inset(48% 0% 48% 0%)" },
-    animate: { clipPath: "inset(0% 0% 0% 0%)" },
-  },
-  tilt: {
-    initial: { opacity: 0, scale: 1.12, rotate: -5 },
-    animate: { opacity: 1, scale: 1, rotate: 0 },
-  },
-  blur: {
-    initial: { opacity: 0.3, filter: "blur(16px)" },
-    animate: { opacity: 1, filter: "blur(0px)" },
-  },
-  scan: {
-    initial: { clipPath: "inset(0% 100% 0% 0%)" },
-    animate: { clipPath: "inset(0% 0% 0% 0%)" },
-  },
-  burn: {
-    initial: { scale: 1 },
-    animate: { scale: 1.14 },
-  },
-  none: { initial: {}, animate: {} },
-};
 
 export function ParallaxImage({
   src,
@@ -197,10 +39,9 @@ export function ParallaxImage({
   const y = useTransform(scrollYProgress, [0, 1], [-strength, strength]);
   const scale = useTransform(scrollYProgress, [0, 0.5, 1], [1.1, 1, 1.1]);
   const tilt = useTransform(scrollYProgress, [0, 1], [-4, 4]);
-  const preset = imageEffects[effect];
 
   return (
-    <div ref={ref} className={`parallax-frame ${className ?? ""}`}>
+    <div ref={ref} data-reveal="fade" data-image-effect={effect} className={`parallax-frame ${className ?? ""}`}>
       <motion.img
         className="parallax-image"
         src={src}
@@ -208,13 +49,9 @@ export function ParallaxImage({
         width={1200}
         height={800}
         fetchPriority="high"
-        initial={reduce ? false : preset.initial}
-        animate={reduce ? undefined : preset.animate}
-        transition={
-          effect === "burn"
-            ? { duration: 9, repeat: Infinity, repeatType: "mirror", ease: "linear" }
-            : { duration: 1.15, ease }
-        }
+        initial={false}
+        animate={!reduce && effect === "burn" ? { scale: [1, 1.14] } : undefined}
+        transition={{ duration: 9, repeat: Infinity, repeatType: "mirror", ease: "linear" }}
         style={
           reduce
             ? undefined
@@ -289,12 +126,7 @@ export function HeroStage({
 }) {
   const reduce = useReducedMotion();
   return (
-    <motion.div
-      className={`hero-stage stage-${theme}`}
-      initial={reduce ? false : { opacity: 0 }}
-      animate={reduce ? undefined : { opacity: 1 }}
-      transition={{ duration: 0.4 }}
-    >
+    <div className={`hero-stage stage-${theme}`}>
       {theme === "western" && (
         <motion.div
           className="stage-rule"
@@ -334,6 +166,6 @@ export function HeroStage({
       )}
       {theme === "retail" && <div className="stage-scan" aria-hidden />}
       {children}
-    </motion.div>
+    </div>
   );
 }

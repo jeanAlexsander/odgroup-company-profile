@@ -1,6 +1,6 @@
 "use client";
 
-import { animate, motion, useInView, useMotionTemplate, useScroll, useTransform } from "framer-motion";
+import { animate, inView, motion, useMotionTemplate, useScroll, useTransform } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 import { useCompact } from "./about/scene";
 import { useReducedMotion } from "./work/use-reduced-motion";
@@ -57,8 +57,12 @@ export function Reel() {
 
 export function Stat({ value, suffix = "" }: { value: number; suffix?: string }) {
   const ref = useRef<HTMLSpanElement>(null);
-  const visible = useInView(ref, { once:true });
+  const [visible, setVisible] = useState(false);
   const reduce = useReducedMotion();
+  useEffect(() => {
+    if (visible || reduce || typeof IntersectionObserver !== "function" || !ref.current) return;
+    return inView(ref.current, () => { setVisible(true); });
+  }, [visible, reduce]);
   useEffect(() => {
     if (visible && !reduce) {
       const controls = animate(0, value, {

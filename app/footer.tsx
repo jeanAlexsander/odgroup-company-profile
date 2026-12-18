@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useInView, useScroll, useTransform } from "framer-motion";
+import { inView, motion, useScroll, useTransform } from "framer-motion";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useReducedMotion } from "./work/use-reduced-motion";
 import { Brief } from "./brief";
@@ -36,10 +36,18 @@ export function Footer() {
   const [index, set] = useState(0);
   const ref = useRef<HTMLElement>(null);
   const reduce = useReducedMotion();
-  const visible = useInView(ref);
+  const [visible, setVisible] = useState(false);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "start start"] });
   const y = useTransform(scrollYProgress, [0, 1], [-250, 0]);
   const scale = useTransform(scrollYProgress, [0, .55], [1, .95]);
+
+  useEffect(() => {
+    if (typeof IntersectionObserver !== "function" || !ref.current) return;
+    return inView(ref.current, () => {
+      setVisible(true);
+      return () => setVisible(false);
+    });
+  }, []);
 
   useLayoutEffect(() => {
     const main = ref.current?.previousElementSibling;

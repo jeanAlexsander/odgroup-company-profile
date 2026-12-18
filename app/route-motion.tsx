@@ -5,11 +5,14 @@ import { usePathname } from "next/navigation";
 import { useLayoutEffect, useRef } from "react";
 import { Effects } from "./about/scene";
 import { finishPageTurn } from "./page-link";
+import { watchReveals } from "./reveal";
 
 export function RouteMotion({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const previousPath = useRef(pathname);
   const content = useRef<HTMLDivElement>(null);
+
+  useLayoutEffect(() => watchReveals(content.current!), []);
 
   useLayoutEffect(() => {
     const root = content.current!;
@@ -23,33 +26,11 @@ export function RouteMotion({ children }: { children: React.ReactNode }) {
         })
       : null;
 
-    const show: IntersectionObserverCallback = (entries, observer) => {
-      for (const { target, isIntersecting, intersectionRatio } of entries) {
-        if (isIntersecting && intersectionRatio >= observer.thresholds[0]) {
-          target.setAttribute("data-shown", "");
-          observer.unobserve(target);
-        }
-      }
-    };
-    const observer = new IntersectionObserver(show, { rootMargin: "0px 0px -5%" });
-    const headline = new IntersectionObserver(show, { threshold: .9 });
-
-    const sync = () => {
-      if (preference.matches) entrance?.cancel();
-      root.querySelectorAll("[data-reveal]:not([data-shown])").forEach((el) => {
-        if (preference.matches) el.setAttribute("data-shown", "");
-        else if (el.matches(".hero .line")) headline.observe(el);
-        else observer.observe(el);
-      });
-    };
-    sync();
-    root.dataset.enhanced = "";
+    if (!entrance) return;
+    const sync = () => { if (preference.matches) entrance.cancel(); };
     preference.addEventListener("change", sync);
     return () => {
-      delete root.dataset.enhanced;
-      observer.disconnect();
-      headline.disconnect();
-      entrance?.cancel();
+      entrance.cancel();
       preference.removeEventListener("change", sync);
     };
   }, [pathname]);

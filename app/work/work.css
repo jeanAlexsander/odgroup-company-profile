@@ -95,20 +95,6 @@ html:where(:has(.work-site)) {
   border-radius: var(--round);
   color: #fff;
 }
-@media (scripting: enabled) {
-  .work-card[data-revealed="false"] {
-    opacity: 0;
-    transform: translateY(50px);
-  }
-}
-.work-card[data-revealed="true"] {
-  opacity: 1;
-  transform: none;
-  transition:
-    opacity 0.6s var(--circle),
-    transform 0.6s var(--circle);
-  transition-delay: calc(var(--row-delay) * 1ms);
-}
 .work-card__poster img {
   transition: scale 0.55s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
@@ -225,11 +211,6 @@ html:where(:has(.work-site)) {
     animation: none;
     opacity: 1;
     transform: none;
-  }
-  .work-card[data-revealed] {
-    opacity: 1;
-    transform: none;
-    transition: none;
   }
   .work-card__poster img {
     transition: none;

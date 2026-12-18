@@ -3,12 +3,20 @@ import type { Page } from "@playwright/test";
 
 function trackRouteAnimations(page: Page) {
   return page.addInitScript(() => {
+    const count = () => {
+      const root = document.documentElement;
+      root.dataset.routeAnimations = String(Number(root.dataset.routeAnimations ?? 0) + 1);
+    };
+    const startViewTransition = document.startViewTransition?.bind(document);
+    if (startViewTransition) {
+      document.startViewTransition = (...args) => {
+        count();
+        return startViewTransition(...args);
+      };
+    }
     const animate = Element.prototype.animate;
     Element.prototype.animate = function (...args) {
-      if (this.classList.contains("route-content")) {
-        const root = document.documentElement;
-        root.dataset.routeAnimations = String(Number(root.dataset.routeAnimations ?? 0) + 1);
-      }
+      if (this.classList.contains("route-content")) count();
       return animate.apply(this, args);
     };
   });
@@ -22,9 +30,9 @@ for (const width of [390, 1521]) {
     const nav = page.getByRole("navigation", { name: "Main navigation" });
     const html = page.locator("html");
     const face = page.getByRole("button", { name: "Change expression" });
-    const homeTitle = page.getByRole("heading", { name: "Digital experiences built with care" });
+    const homeTitle = page.getByRole("heading", { name: "Extraordinary Digital Experiences", exact: true });
     await expect(homeTitle).toBeVisible();
-    await expect(page.locator(".home-project")).toHaveCount(3);
+    await expect(page.locator(".showcase .work-card")).toHaveCount(4);
     await expect.poll(() => page.locator(".home-showcase").evaluate((image: HTMLImageElement) => image.naturalWidth))
       .toBeGreaterThan(0);
     expect(await html.evaluate((root) => root.scrollWidth)).toBeLessThanOrEqual(width);
@@ -41,7 +49,7 @@ for (const width of [390, 1521]) {
     await expect(html).toHaveAttribute("data-route-animations", "1");
     await expect(nav.getByRole("link", { name: "About", exact: true })).toHaveAttribute("aria-current", "page");
     await expect(nav.boundingBox()).resolves.toEqual(originalBox);
-    await expect(page.locator("body")).toHaveCSS("background-color", "rgb(222, 233, 238)");
+    await expect(page.locator("body")).toHaveCSS("background-color", "rgb(216, 231, 238)");
 
     await nav.getByRole("link", { name: "Work", exact: true }).click();
     await expect(page).toHaveURL(/\/work$/);
@@ -82,12 +90,19 @@ test("hash links and category history skip the page transition", async ({ page }
   await expect(categories.getByRole("link", { name: "Not for Profit" })).toHaveAttribute("aria-current", "page");
   await expect(html).not.toHaveAttribute("data-route-animations", /.+/);
 
-  await nav.getByRole("link", { name: "Expertise", exact: true }).click();
-  await expect(page).toHaveURL(/\/about#expertise$/);
-  await expect(page.locator("#expertise")).toBeInViewport();
-  await nav.getByRole("link", { name: "Thinking", exact: true }).click();
-  await expect(page).toHaveURL(/\/about#values$/);
-  await expect(page.locator("#values")).toBeInViewport();
+  const expertise = nav.getByRole("button", { name: "Expertise" });
+  await expertise.click();
+  await expect(expertise).toHaveAttribute("aria-expanded", "true");
+  await nav.getByRole("link", { name: "Websites", exact: true }).click();
+  await expect(page).toHaveURL(/\/expertise#websites$/);
+  await expect(page.locator("#websites")).toBeInViewport();
+  await expect(expertise).toHaveAttribute("aria-expanded", "false");
+  await expect(html).not.toHaveAttribute("data-route-animations", /.+/);
+
+  await expertise.click();
+  await nav.getByRole("link", { name: "Laravel", exact: true }).click();
+  await expect(page).toHaveURL(/\/expertise#laravel$/);
+  await expect(page.locator("#laravel")).toBeInViewport();
   await expect(html).not.toHaveAttribute("data-route-animations", /.+/);
   await expect(html).toHaveAttribute("data-navigation-test", "ready");
 });

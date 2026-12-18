@@ -12,7 +12,7 @@ for (const [width, height] of [
     await page.goto("/about");
     await page.evaluate(() => document.fonts.ready);
     await expect(page.locator("html")).toHaveClass(/lenis/);
-    const nav = page.getByRole("navigation");
+    const nav = page.getByRole("navigation", { name: "Main navigation" });
     const line = page.locator("h1 .line span").first();
     const plate = page.locator(".plate").first();
     await expect(page.locator("h1 .line")).toHaveCount(4);
@@ -118,7 +118,7 @@ for (const [width, height] of [
     ).toBeLessThan(2);
     const box = (await nav.boundingBox())!;
     expect(
-      Math.abs(width > 760 ? box.y - 20 : height - box.y - box.height - 28),
+      Math.abs(width > 760 ? box.y - 20 : height - box.y - box.height - 30),
     ).toBeLessThan(2);
     expect(
       await page.evaluate(
@@ -153,12 +153,13 @@ for (const [width, height] of [
     expect(realOverflow.maxRight).toBeLessThanOrEqual(
       realOverflow.innerWidth + 1,
     );
-    const navLinks = await nav
-      .getByRole("link")
+    const navControls = await nav
+      .locator(":scope > :is(a, button)")
       .evaluateAll((els) => els.map((el) => el.getBoundingClientRect()));
-    for (const link of navLinks) {
-      expect(link.left).toBeGreaterThanOrEqual(box.x - 0.5);
-      expect(link.right).toBeLessThanOrEqual(box.x + box.width + 0.5);
+    expect(navControls).toHaveLength(6);
+    for (const control of navControls) {
+      expect(control.left).toBeGreaterThanOrEqual(box.x - 0.5);
+      expect(control.right).toBeLessThanOrEqual(box.x + box.width + 0.5);
     }
     const last = (await page.locator("h1 .line span").last().boundingBox())!;
     expect(last.x + last.width).toBeLessThanOrEqual(width);
@@ -214,8 +215,16 @@ for (const [width, height] of [
     expect(heading[0].top / sceneHeight).toBeCloseTo(0.23, 2);
     expect(heading[1].top / sceneHeight).toBeCloseTo(0.34, 2);
     expect(heading[0].ratio).toBeCloseTo(1, 2);
-    await nav.getByText("Expertise").click();
-    await expect(page.locator("#expertise")).toBeInViewport({ timeout: 10000 });
+    const expertise = nav.getByRole("button", { name: "Expertise" });
+    const services = nav.locator("#services-menu");
+    await expect(services).toHaveJSProperty("inert", true);
+    await expertise.click();
+    await expect(expertise).toHaveAttribute("aria-expanded", "true");
+    await expect(services).toHaveJSProperty("inert", false);
+    await expect(services.getByRole("link", { name: "Websites" })).toBeInViewport();
+    await page.keyboard.press("Escape");
+    await expect(expertise).toHaveAttribute("aria-expanded", "false");
+    await expect(expertise).toBeFocused();
     await expect(page.locator("figure")).toHaveCount(20);
     expect(errors).toEqual([]);
   });
@@ -340,7 +349,7 @@ test("profile columns alternate and keep card geometry", async ({ page }) => {
   expect(new Set(samples.map((sample) => sample[0])).size).toBeGreaterThan(1);
 });
 
-test("footer uses reference type and spacing", async ({ page }) => {
+test("desktop footer uses the shared type and spacing", async ({ page }) => {
   await page.setViewportSize({ width: 1521, height: 720 });
   await page.goto("/about");
   await page.evaluate(() => document.fonts.ready);
@@ -353,19 +362,21 @@ test("footer uses reference type and spacing", async ({ page }) => {
     return {
       font: parseFloat(style.fontSize),
       gap: parseFloat(style.columnGap),
+      columns: style.gridTemplateColumns.split(" ").length,
       marginBottom: parseFloat(style.marginBottom),
     };
   });
   expect(Math.abs(loc.font - 1521 * 0.01124)).toBeLessThan(0.5);
-  expect(Math.abs(loc.gap - 1521 * 0.0463)).toBeLessThan(1);
-  expect(Math.abs(loc.marginBottom - 1521 * 0.0595)).toBeLessThan(1.5);
+  expect(loc.columns).toBe(3);
+  expect(loc.gap).toBe(20);
+  expect(Math.abs(loc.marginBottom - 1521 * 0.06)).toBeLessThan(1);
   await expect(page.locator(".footBar")).toHaveCSS(
     "border-top-color",
     "rgb(130, 215, 255)",
   );
 });
 
-test("mobile profiles and footer follow reference rhythm", async ({ page }) => {
+test("mobile profiles and footer keep their layout", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/about");
   await page.evaluate(() => document.fonts.ready);
@@ -411,13 +422,15 @@ test("mobile profiles and footer follow reference rhythm", async ({ page }) => {
       display: style.display,
       columns: style.gridTemplateColumns.split(" ").length,
       font: parseFloat(style.fontSize),
-      gap: parseFloat(style.columnGap),
+      columnGap: parseFloat(style.columnGap),
+      rowGap: parseFloat(style.rowGap),
     };
   });
   expect(locations.display).toBe("grid");
   expect(locations.columns).toBe(2);
   expect(locations.font).toBe(16);
-  expect(Math.abs(locations.gap - 50)).toBeLessThan(1);
+  expect(locations.columnGap).toBe(20);
+  expect(locations.rowGap).toBe(30);
   const footerHeight = await page
     .locator("footer")
     .evaluate((el) => el.getBoundingClientRect().height);

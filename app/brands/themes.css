@@ -66,11 +66,6 @@
   color: #fff;
 }
 
-.hero-word {
-  display: inline-block;
-  margin-right: 0.24em;
-}
-
 .parallax-frame {
   overflow: hidden;
 }
@@ -81,8 +76,26 @@
   object-fit: cover;
 }
 
-.ticker {
-  overflow: hidden;
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  .parallax-frame[data-reveal-ready][data-shown] .parallax-image {
+    animation: entity-image-in 1.15s var(--ease);
+  }
+  [data-image-effect="clip"] { --image-clip: inset(48% 0); }
+  [data-image-effect="scan"] { --image-clip: inset(0 100% 0 0); }
+  [data-image-effect="blur"] { --image-filter: blur(16px); }
+  [data-image-effect="tilt"] { --image-scale: 1.12; --image-rotate: -5deg; }
+}
+
+@keyframes entity-image-in {
+  from {
+    clip-path: var(--image-clip, inset(0));
+    filter: var(--image-filter, none);
+    scale: var(--image-scale, 1);
+    rotate: var(--image-rotate, 0deg);
+  }
+}
+
+.ticker {  overflow: hidden;
   padding: 14px 0;
   border-block: 1px solid var(--theme-line);
   background: var(--theme-surface);

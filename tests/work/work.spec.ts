@@ -20,10 +20,11 @@ test("hero matches the measured landing box", async ({ page }) => {
   expect(Math.abs(h1.width - t.hero.h1.width)).toBeLessThan(2.5);
 });
 
-test("header keeps six links and marks work", async ({ page }) => {
+test("header keeps six primary controls and marks Work", async ({ page }) => {
   await page.goto("/work");
   const nav = page.getByRole("navigation", { name: "Main navigation" });
-  await expect(nav.getByRole("link")).toHaveCount(6);
+  await expect(nav.locator(":scope > a")).toHaveCount(5);
+  await expect(nav.getByRole("button", { name: "Expertise" })).toHaveAttribute("aria-expanded", "false");
   await expect(nav.getByRole("link", { name: "Work" })).toHaveAttribute(
     "aria-current",
     "page",
@@ -95,35 +96,23 @@ test("cards reveal once and stay visible", async ({ page }) => {
   await page.goto("/work");
   const card = page.locator(".work-card").nth(10);
   await card.scrollIntoViewIfNeeded();
-  await expect(card).toHaveAttribute("data-revealed", "true");
+  await expect(card).toHaveAttribute("data-shown", "");
   await expect(card).toHaveCSS("opacity", "1");
-  const matrix = await card.evaluate((e) => getComputedStyle(e).transform);
-  if (matrix !== "none") {
-    const [a, b, c, d, tx, ty] = matrix
-      .slice(matrix.indexOf("(") + 1, -1)
-      .split(",")
-      .map(Number);
-    expect(Math.abs(a - 1)).toBeLessThan(0.001);
-    expect(Math.abs(d - 1)).toBeLessThan(0.001);
-    expect(Math.abs(b) + Math.abs(c)).toBeLessThan(0.001);
-    expect(Math.abs(tx)).toBeLessThan(0.5);
-    expect(Math.abs(ty)).toBeLessThan(0.5);
-  }
+  await expect(card).toHaveCSS("translate", "none");
 });
 
-test("hover moves the poster", async ({ page }) => {
+test("hover scales the poster", async ({ page }) => {
   await page.setViewportSize({ width: 1521, height: 900 });
   await page.goto("/work");
   const card = page.locator(".work-card--landscape").first();
   await card.scrollIntoViewIfNeeded();
-  await page.waitForTimeout(500);
+  await expect(card).toHaveCSS("opacity", "1");
   const img = card.locator("img");
-  const before = await img.evaluate((e) => getComputedStyle(e).transform);
+  await expect(img).toHaveCSS("scale", "none");
   await card.hover();
-  await page.waitForTimeout(600);
-  expect(await img.evaluate((e) => getComputedStyle(e).transform)).not.toBe(
-    before,
-  );
+  await expect(img).toHaveCSS("scale", "1.035");
+  await page.mouse.move(0, 0);
+  await expect(img).toHaveCSS("scale", "none");
 });
 
 test("reduced motion shows cards without movement", async ({ page }) => {
@@ -170,9 +159,9 @@ test("footer keeps the contact call to action", async ({ page }) => {
 test("page spacing matches the reference landmarks", async ({ page }) => {
   const t = targets["1521"];
   await page.setViewportSize({ width: 1521, height: 720 });
+  await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto("/work");
-  await page.locator("footer").scrollIntoViewIfNeeded();
-  await page.waitForTimeout(500);
+  await expect(page.locator("#work-hero")).toHaveCSS("scale", "none");
   const gap = await page.evaluate(() => {
     const grid = document.querySelector(".work-grid")!.getBoundingClientRect();
     const footer = document.querySelector("footer")!.getBoundingClientRect();

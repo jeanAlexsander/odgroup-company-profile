@@ -17,6 +17,12 @@ export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
       <body>
+        <div className="intro-curtain" aria-hidden="true">
+          <div className="intro-mark">
+            <span className="intro-leaf">✳</span>
+            <span>Oemah Daun Groups</span>
+          </div>
+        </div>
         <SiteNavigation />
         <RouteMotion>{children}</RouteMotion>
       </body>
